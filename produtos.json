@@ -238,19 +238,19 @@
     "nome": "O Livro da Ciência (As Grandes Ideias de Todos os Tempos)",
     "autor": "Globo Livros",
     "categorias": [
-      "ciência",
-      "especiais"
+      "especiais",
+      "ciência"
     ],
-    "categoria": "ciência",
-    "valor": null,
-    "estado": "Seminovo",
+    "categoria": "especiais",
+    "valor": 50,
+    "estado": "",
     "descricao": "Guia visual ilustrado que apresenta mais de cem grandes descobertas e teorias científicas da Antiguidade aos dias atuais, com infográficos, linhas do tempo e explicações acessíveis sobre física, biologia, química e astronomia.",
     "imagens": {
       "frente": "images/fotos-livros/C4E5FFDD-617D-49D4-9C9D-64EDD6747577 2026-11-15 às 16.01.08.jpeg",
-      "verso": "images/fotos-livros/AE4FB81F-80DF-4DA2-A8CB-05A0D647DF8E 2026-11-15 às 16.01.25.jpeg",
-      "lombada1": "images/fotos-livros/912D92B2-C74F-4E29-840F-AD2E9F42798D 2026-11-15 às 16.01.16.jpeg",
+      "verso": "images/fotos-livros/912D92B2-C74F-4E29-840F-AD2E9F42798D 2026-11-15 às 16.01.16.jpeg",
+      "lombada1": "",
       "lombada2": "",
-      "folhas": "",
+      "folhas": "images/fotos-livros/AE4FB81F-80DF-4DA2-A8CB-05A0D647DF8E 2026-11-15 às 16.01.25.jpeg",
       "detalhes": []
     },
     "vendido": false
