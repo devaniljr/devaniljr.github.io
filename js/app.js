@@ -37,10 +37,19 @@ const CATEGORY_NAMES = {
 // ==========================================================================
 // Utilitário de Preço por Cidade
 // ==========================================================================
+function hasBookPrice(book) {
+  return Number(book.valor) > 0;
+}
+
 function getBookPrice(book) {
-  const base = Number(book.valor) || 0;
+  if (!hasBookPrice(book)) return 0;
+  const base = Number(book.valor);
   if (state.cidade === 'nacional') return base + CONFIG.FRETE_EXTRA_NACIONAL;
   return base;  // porto-velho ou ainda não escolheu
+}
+
+function formatBookPrice(book) {
+  return hasBookPrice(book) ? formatBRL(getBookPrice(book)) : 'A combinar';
 }
 
 function getCidadeLabel() {
@@ -267,7 +276,7 @@ function renderCatalog() {
           <p class="book-card__author">${author}</p>
 
           <div class="book-card__footer">
-            <div class="book-card__price">${formatBRL(getBookPrice(book))}</div>
+            <div class="book-card__price">${formatBookPrice(book)}</div>
 
             <div class="book-card__actions">
               <button class="btn btn-secondary btn-sm" onclick="openBookModal('${book.id}')" title="Ver fotos deste livro">
@@ -295,7 +304,7 @@ window.openBookModal = function(bookId) {
 
   DOM.modalBookTitle.textContent = book.nome;
   DOM.modalBookAuthor.textContent = book.autor ? `Por ${book.autor}` : '';
-  DOM.modalBookPrice.textContent = formatBRL(getBookPrice(book));
+  DOM.modalBookPrice.textContent = formatBookPrice(book);
   DOM.modalBookCondition.textContent = book.estado || 'Exemplar físico';
   DOM.modalBookDescription.textContent = book.descricao || 'Exemplar bem cuidado, pronto para leitura e pronta entrega.';
 
@@ -494,7 +503,7 @@ function closeCartDrawer() {
 // ==========================================================================
 function buySingleBookViaWhatsApp(book) {
   const bookName = book.nome || 'Livro';
-  const price = formatBRL(getBookPrice(book));
+  const price = formatBookPrice(book);
   const freteInfo = state.cidade === 'porto-velho'
     ? 'Frete: GRATIS (entrega em Porto Velho - Registro Modico Correios)'
     : state.cidade === 'nacional'

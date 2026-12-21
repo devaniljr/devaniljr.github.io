@@ -232,5 +232,1081 @@
       "detalhes": []
     },
     "vendido": false
+  },
+  {
+    "id": "livro-lote-01",
+    "nome": "Nascidos em Tempos Líquidos",
+    "autor": "Zygmunt Bauman e Thomas Leoncini",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Em diálogos acessíveis, Bauman e Leoncini analisam como a geração nascida na era da internet, das redes sociais e do consumo instantâneo lida com identidade, relacionamentos, trabalho e ansiedade em um mundo em constante transformação.",
+    "imagens": {
+      "frente": "images/fotos-livros/D3F1E651-8A01-4E85-83B9-52BA574BFE9F 2026-11-13 às 15.34.39.jpeg",
+      "verso": "images/fotos-livros/5C6A2DA8-8A5A-4558-B384-78E933E3B951 2026-11-13 às 15.35.03.jpeg",
+      "lombada1": "images/fotos-livros/4E4B4F96-0201-4EFA-B05C-9FDA8BB1CFEF 2026-11-13 às 15.34.49.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-02",
+    "nome": "Neurocomic",
+    "autor": "Matteo Farinella e Hana Roš",
+    "categorias": [
+      "ciência",
+      "especiais"
+    ],
+    "categoria": "ciência",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Uma história em quadrinhos científica que leva o leitor a uma viagem ilustrada pelo interior do cérebro humano, explicando de forma lúdica como funcionam neurônios, sinapses, memória e percepção.",
+    "imagens": {
+      "frente": "images/fotos-livros/1880FC6F-2FB1-4312-9F81-A1D9FBAC9637 2026-11-13 às 15.38.31.jpeg",
+      "verso": "images/fotos-livros/5CD5F397-43B4-41B6-AE0C-5E3F5B2CD42E 2026-11-13 às 15.39.20.jpeg",
+      "lombada1": "images/fotos-livros/48F453BF-D854-4EB7-B5BF-96B267CCCF92 2026-11-13 às 15.38.40.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-03",
+    "nome": "O Romance da Ciência",
+    "autor": "Carl Sagan",
+    "categorias": [
+      "ciência"
+    ],
+    "categoria": "ciência",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Coletânea de ensaios em que Carl Sagan explora com clareza e entusiasmo temas como o sistema solar, a busca por vida extraterrestre, a história da ciência e o papel do pensamento crítico diante de mitos e pseudociências.",
+    "imagens": {
+      "frente": "images/fotos-livros/D961C54E-702C-4CD8-BF33-199AE8CC2F41 2026-11-13 às 15.39.58.jpeg",
+      "verso": "images/fotos-livros/8AC2959F-E479-408A-99B3-7C741B92C4F0 2026-11-13 às 15.40.27.jpeg",
+      "lombada1": "images/fotos-livros/A54DA53B-FCCB-4C4E-8658-0718B6E6E88C 2026-11-13 às 15.40.08.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-04",
+    "nome": "O Básico da Filosofia",
+    "autor": "Nigel Warburton",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Introdução direta e clara aos principais problemas da filosofia — como existência de Deus, certo e errado, política, conhecimento e mente — apresentando argumentos clássicos e contemporâneos sem jargões excessivos.",
+    "imagens": {
+      "frente": "images/fotos-livros/21FA7D0E-E029-4C13-922C-478633AE3624 2026-11-13 às 15.41.05.jpeg",
+      "verso": "images/fotos-livros/5BF8B275-0286-41E6-BD2F-2B8EBEE61369 2026-11-13 às 15.41.28.jpeg",
+      "lombada1": "images/fotos-livros/1E96CABC-EB87-4999-ADDA-BE955B9CA025 2026-11-13 às 15.41.21.jpeg",
+      "lombada2": "images/fotos-livros/AE807F69-FFCF-41F7-9877-50B6A8443E49 2026-11-13 às 15.41.51.jpeg",
+      "folhas": "images/fotos-livros/DAA1064F-CF6F-4585-9996-EB38BEB75FB6 2026-11-13 às 15.42.00.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/162AD631-F3D1-444C-AE92-03E7129D2F0D 2026-11-13 às 15.42.29.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-05",
+    "nome": "História da Felicidade",
+    "autor": "Peter N. Stearns",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "O historiador Peter N. Stearns investiga como a ideia de felicidade mudou ao longo dos séculos e em diferentes culturas, mostrando quando e por que ser feliz passou a ser visto como um objetivo central da vida moderna.",
+    "imagens": {
+      "frente": "images/fotos-livros/8C2CC974-2E9A-4053-83CB-2B751C5423A6 2026-11-13 às 15.43.07.jpeg",
+      "verso": "images/fotos-livros/0B713247-8EC8-4D24-B575-4A32F8D99D19 2026-11-13 às 15.43.48.jpeg",
+      "lombada1": "images/fotos-livros/29D22D65-A9DE-4C53-8B34-B16C8AD0CF8C 2026-11-13 às 15.43.37.jpeg",
+      "lombada2": "images/fotos-livros/A7767B3B-1E5D-49EE-A1D8-82777946D4F5 2026-11-13 às 15.44.18.jpeg",
+      "folhas": "images/fotos-livros/4FD2628E-3945-4D66-AF98-BF2E9E6FCDB9 2026-11-13 às 15.44.28.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/5CB1BD22-2864-45A9-942B-945E7C2E38B6 2026-11-13 às 15.44.53.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/8156ABF6-B7CB-4692-A801-28B0DC464A89 2026-11-13 às 15.45.21.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-06",
+    "nome": "Vigiar e Punir: Nascimento da Prisão",
+    "autor": "Michel Foucault",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Obra clássica em que Foucault analisa a transição das punições físicas públicas para o sistema prisional moderno, revelando como a disciplina, a vigilância e o controle moldaram instituições como prisões, escolas e hospitais.",
+    "imagens": {
+      "frente": "images/fotos-livros/F583C942-5248-43BA-A5B3-7627C4EDFC6C 2026-11-13 às 15.46.22.jpeg",
+      "verso": "images/fotos-livros/76E35345-1015-46C4-86AC-FA5855751E57 2026-11-13 às 15.46.44.jpeg",
+      "lombada1": "images/fotos-livros/A13DAEFE-CB49-42A1-A90F-744D035BB86A 2026-11-13 às 15.46.31.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-07",
+    "nome": "The Blackwell Companion to Philosophy (2nd Edition)",
+    "autor": "Nicholas Bunnin e E. P. Tsui-James (Orgs.)",
+    "categorias": [
+      "filosofia",
+      "especiais"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Obra de referência em inglês que reúne ensaios abrangentes de especialistas sobre todas as grandes áreas da filosofia — lógica, epistemologia, metafísica, ética, filosofia da mente, da ciência e história da filosofia.",
+    "imagens": {
+      "frente": "images/fotos-livros/E3D08F37-724D-4EED-B374-2FA3C68B2EDF 2026-11-13 às 15.47.25.jpeg",
+      "verso": "images/fotos-livros/B67B6BC7-54E1-418D-AE63-428E5B379CC6 2026-11-13 às 15.48.42.jpeg",
+      "lombada1": "images/fotos-livros/FB2AE017-D6DD-4EE8-8970-0255DFB76F51 2026-11-13 às 15.48.28.jpeg",
+      "lombada2": "images/fotos-livros/41F26345-AE7F-45E7-85D7-F8E51E2E01FF 2026-11-13 às 15.49.00.jpeg",
+      "folhas": "images/fotos-livros/A8EAC859-F8B3-486A-A753-455747293B86 2026-11-13 às 15.49.07.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/90ADBFEF-57F7-4AA9-9C71-04FDB292CA4A 2026-11-13 às 15.49.17.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-08",
+    "nome": "O Livro da Ciência (As Grandes Ideias de Todos os Tempos)",
+    "autor": "Globo Livros",
+    "categorias": [
+      "ciência",
+      "especiais"
+    ],
+    "categoria": "ciência",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Guia visual ilustrado que apresenta mais de cem grandes descobertas e teorias científicas da Antiguidade aos dias atuais, com infográficos, linhas do tempo e explicações acessíveis sobre física, biologia, química e astronomia.",
+    "imagens": {
+      "frente": "images/fotos-livros/C4E5FFDD-617D-49D4-9C9D-64EDD6747577 2026-11-15 às 16.01.08.jpeg",
+      "verso": "images/fotos-livros/AE4FB81F-80DF-4DA2-A8CB-05A0D647DF8E 2026-11-15 às 16.01.25.jpeg",
+      "lombada1": "images/fotos-livros/912D92B2-C74F-4E29-840F-AD2E9F42798D 2026-11-15 às 16.01.16.jpeg",
+      "lombada2": "images/fotos-livros/468EAF58-B377-4369-BF50-E36BF7B707F9 2026-11-15 às 16.01.45.jpeg",
+      "folhas": "images/fotos-livros/813A204A-97BD-4A7C-BB90-EC3B00C114EE 2026-11-15 às 16.01.56.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/780A2DA4-479F-488A-A35B-9762B08128A6 2026-11-15 às 16.02.10.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/62E9BABD-46E4-48EF-A80D-7FE403D3ABB8 2026-11-15 às 16.02.29.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/9A68AAF0-70EE-4A4B-A408-B7E20B7A041F 2026-11-15 às 16.02.36.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/9C54E9F8-83C2-4D8A-A1B1-0EAAAEF50B7A 2026-11-15 às 16.02.51.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-09",
+    "nome": "Dicionário de Política (Vols. 1 e 2 · 13ª ed.)",
+    "autor": "Norberto Bobbio, Nicola Matteucci e Gianfranco Pasquino",
+    "categorias": [
+      "filosofia",
+      "concursos"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Enciclopédia de referência fundamental para ciência política, direito e ciências sociais, reunindo verbetes detalhados sobre conceitos, instituições, ideologias e pensadores políticos.",
+    "imagens": {
+      "frente": "images/fotos-livros/2721F96D-4672-4E20-8730-ADC903326318 2026-11-15 às 16.03.34.jpeg",
+      "verso": "images/fotos-livros/BFD7480C-9144-456B-91FD-73A56393F6F6 2026-11-15 às 16.04.23.jpeg",
+      "lombada1": "images/fotos-livros/99FE6AA4-B697-4D9D-9C70-C45013B49DC2 2026-11-15 às 16.03.44.jpeg",
+      "lombada2": "images/fotos-livros/9B25AE0B-6F55-46D3-85B7-6847E0438962 2026-11-15 às 16.04.29.jpeg",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-10",
+    "nome": "Metafísica",
+    "autor": "Aristóteles (Trad. Edson Bini)",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Texto central da filosofia ocidental no qual Aristóteles investiga o ser enquanto ser, as causas primeiras, a substância, a potência e o ato, lançando as bases da ontologia clássica.",
+    "imagens": {
+      "frente": "images/fotos-livros/D48710EA-CA3C-4DEB-8E31-1E54C8D2C58A 2026-11-15 às 16.05.23.jpeg",
+      "verso": "",
+      "lombada1": "images/fotos-livros/C8A4C6E5-A60E-44B6-8DD6-E96E0AB4DCC9 2026-11-15 às 16.05.31.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-11",
+    "nome": "Diário Estoico: 366 Lições Sobre Sabedoria, Perseverança e a Arte de Viver",
+    "autor": "Ryan Holiday e Stephen Hanselman",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Coletânea de reflexões diárias baseadas nos ensinamentos de Sêneca, Epicteto e Marco Aurélio, oferecendo lições práticas de autocontrole, clareza mental e resiliência para o dia a dia.",
+    "imagens": {
+      "frente": "images/fotos-livros/A5202220-B5D9-46BF-821D-ABF9A4FC4F1D 2026-11-15 às 16.07.07.jpeg",
+      "verso": "images/fotos-livros/DC31BD75-EC30-41F8-B464-73E2D80CD297 2026-11-15 às 16.07.36.jpeg",
+      "lombada1": "images/fotos-livros/FF68C8B2-4E48-434F-AE76-788C2B6E2209 2026-11-15 às 16.07.17.jpeg",
+      "lombada2": "images/fotos-livros/D9163963-AA4B-42A1-8815-8D386CDD37EF 2026-11-15 às 16.07.48.jpeg",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-12",
+    "nome": "O Pequeno Manual Estoico",
+    "autor": "Jonas Salzgeber",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Guia prático e acessível sobre como aplicar os princípios do estoicismo na vida cotidiana para lidar melhor com adversidades, emoções e decisões.",
+    "imagens": {
+      "frente": "images/fotos-livros/3AFA3597-6BB1-4CD4-A865-82111F64A666 2026-11-15 às 16.08.36.jpeg",
+      "verso": "images/fotos-livros/A9AD90A4-4D54-4A13-BF79-4C9A66287F03 2026-11-15 às 16.09.01.jpeg",
+      "lombada1": "images/fotos-livros/1D0BA072-AA7E-4B2B-B919-FE9003727A84 2026-11-15 às 16.08.44.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-13",
+    "nome": "Harry Potter (Pedra Filosofal, Câmara Secreta e Prisioneiro de Azkaban)",
+    "autor": "J. K. Rowling",
+    "categorias": [
+      "ficção"
+    ],
+    "categoria": "ficção",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Os três primeiros volumes da saga que acompanha o jovem bruxo Harry Potter em sua descoberta do mundo mágico, sua chegada a Hogwarts e os primeiros mistérios envolvendo Lord Voldemort.",
+    "imagens": {
+      "frente": "images/fotos-livros/AF997D7E-DE3F-4BD0-BA7F-7CA0F44B1C5C 2026-11-15 às 16.09.41.jpeg",
+      "verso": "",
+      "lombada1": "",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-14",
+    "nome": "Nietzsche Hoje: Sobre os Desafios da Vida Contemporânea",
+    "autor": "Viviane Mosé",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "A filósofa Viviane Mosé dialoga com o pensamento de Friedrich Nietzsche para refletir sobre crise de valores, niilismo, criatividade e os desafios da vida contemporânea.",
+    "imagens": {
+      "frente": "images/fotos-livros/8043ED18-DEE2-4E99-9247-A1575C47265B 2026-12-19 às 11.56.18.jpeg",
+      "verso": "",
+      "lombada1": "images/fotos-livros/73087255-2BB4-4C92-9A1A-1A0B7CA08874 2026-12-19 às 11.56.28.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-15",
+    "nome": "No que Acredito",
+    "autor": "Bertrand Russell",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Ensaio conciso e provocador em que Bertrand Russell expõe sua visão racionalista e humanista sobre ética, religião, liberdade, ciência e o sentido de uma boa vida.",
+    "imagens": {
+      "frente": "images/fotos-livros/2C6CFF73-024B-4B4F-A189-DD170E825600 2026-12-19 às 11.57.39.jpeg",
+      "verso": "",
+      "lombada1": "images/fotos-livros/957E8478-8692-4F0D-B051-50F20FDA4255 2026-12-19 às 11.58.04.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-16",
+    "nome": "Trilogia da Fundação",
+    "autor": "Isaac Asimov",
+    "categorias": [
+      "ficção",
+      "especiais"
+    ],
+    "categoria": "ficção",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Clássico absoluto da ficção científica que narra a tentativa do matemático Hari Seldon de preservar o conhecimento humano e reduzir a era de trevas após a queda inevitável do Império Galáctico.",
+    "imagens": {
+      "frente": "images/fotos-livros/1DBE7CA5-D808-4FDA-A6BD-A107A43C9067 2026-12-19 às 11.58.45.jpeg",
+      "verso": "",
+      "lombada1": "images/fotos-livros/CC7C71B6-6EA3-4293-8086-E2707B120CD1 2026-12-19 às 11.59.07.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-17",
+    "nome": "A Origem das Espécies (Edipro)",
+    "autor": "Charles Darwin",
+    "categorias": [
+      "ciência",
+      "especiais"
+    ],
+    "categoria": "ciência",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Obra revolucionária que fundamentou a biologia moderna ao apresentar a teoria da evolução por seleção natural, explicando como as espécies se adaptam e se diversificam ao longo do tempo.",
+    "imagens": {
+      "frente": "images/fotos-livros/F7E00CF6-E96F-42A7-B7AF-259A98CBBD79 2026-12-19 às 11.59.44.jpeg",
+      "verso": "images/fotos-livros/523F95BF-095C-47B3-81F7-AB901BECA37D 2026-12-19 às 12.00.27.jpeg",
+      "lombada1": "images/fotos-livros/281A19B4-5D9D-47AC-81DD-FBB478BC2724 2026-12-19 às 12.00.00.jpeg",
+      "lombada2": "images/fotos-livros/BD7B0C1F-4CE6-447D-B762-BCBBD7369050 2026-12-19 às 12.00.39.jpeg",
+      "folhas": "images/fotos-livros/8C2DD1F8-FF80-465D-A76F-F6BFD796D5CB 2026-12-19 às 12.00.54.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/32CD9AD0-66D7-447B-9346-1230CE36FFD0 2026-12-19 às 12.01.05.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/56E2E83C-6229-49C1-B77B-0E9464E4DF3E 2026-12-19 às 12.01.36.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/8131C439-2E6B-441F-A317-AF8F9C0A806F 2026-12-19 às 12.01.51.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/FCB27256-4D2F-42EA-9905-0FF0181CCF9A 2026-12-19 às 12.01.59.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/6BFF2A8B-CDAA-424F-900D-41FBE1644B28 2026-12-19 às 12.02.20.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/3C251F58-704F-4605-9ABF-B3191F983787 2026-12-19 às 12.02.30.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/4442DC54-CB2F-4367-AF19-CE0B1A671E3D 2026-12-19 às 12.02.54.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/D6810201-1323-496C-82FA-710883B6D262 2026-12-19 às 12.03.01.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/ABB26861-4209-4434-9400-FDD893B73829 2026-12-19 às 12.03.14.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/4A575839-7AE1-4399-BA3A-39B31CDA3E7E 2026-12-19 às 12.03.21.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/8A1029FF-696B-423C-BD20-C7B8B398642B 2026-12-19 às 12.03.35.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/F168AC38-8896-4A09-B8BF-B9572531FB26 2026-12-19 às 12.03.43.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/E089E944-292D-4732-96D8-03AC9D80A421 2026-12-19 às 12.04.07.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/0383C234-77C2-45B6-AFDC-B4E343E2659E 2026-12-19 às 12.04.19.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-18",
+    "nome": "Use a Cabeça! Padrões de Projetos (Design Patterns, 2ª ed.)",
+    "autor": "Eric Freeman, Elisabeth Freeman, Kathy Sierra e Bert Bates",
+    "categorias": [
+      "programação"
+    ],
+    "categoria": "programação",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Livro didático e visualmente envolvente que ensina os principais padrões de projeto orientados a objetos (Factory, Observer, Decorator, Strategy e outros) com exemplos práticos em Java.",
+    "imagens": {
+      "frente": "images/fotos-livros/208B4137-B376-41B7-9E53-819B7EF52B1D 2026-12-19 às 12.05.33.jpeg",
+      "verso": "",
+      "lombada1": "images/fotos-livros/C5060614-AA0F-48C2-8BC8-AF2A58606D34 2026-12-19 às 12.05.42.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-19",
+    "nome": "Apologia de Sócrates (Edipro)",
+    "autor": "Platão",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Relato do discurso de defesa de Sócrates diante do tribunal de Atenas, no qual o filósofo defende a busca pela verdade, o exame crítico da própria vida e a integridade intelectual acima do medo da morte.",
+    "imagens": {
+      "frente": "images/fotos-livros/3A3D2E28-A9D4-4A35-B2D0-9989872A3126 2026-12-19 às 13.24.46.jpeg",
+      "verso": "images/fotos-livros/C5C3CB7E-BA84-4883-ABB4-0689E82CEA5F 2026-12-19 às 13.25.06.jpeg",
+      "lombada1": "images/fotos-livros/01BEAB0B-A562-4413-9871-677CC3C0FB64 2026-12-19 às 13.24.53.jpeg",
+      "lombada2": "images/fotos-livros/B807094C-0FC9-488A-815A-C8F8C5BDB1C6 2026-12-19 às 13.25.13.jpeg",
+      "folhas": "images/fotos-livros/609F66BD-ACD6-4A92-BCE0-86EF020B024B 2026-12-19 às 13.25.32.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/12B9E59C-1D2A-4C9A-99FE-9837DAC3C22C 2026-12-19 às 13.25.47.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/0CB8CE6E-E354-4C3F-A6C8-B40E126AE925 2026-12-19 às 13.26.01.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/5F5EB6BD-716D-4E9F-9792-25B97593912A 2026-12-19 às 13.26.14.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/6C46A1E5-C6EA-472C-A5B7-2947ACC109AE 2026-12-19 às 13.26.26.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/64D1AB3D-44FD-4053-B7AE-C0071B095EF1 2026-12-19 às 13.26.39.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/FE8D824C-B11C-422E-BA35-34031E487309 2026-12-19 às 13.26.48.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/60D7EEDE-BED6-4688-99D1-E359F350225D 2026-12-19 às 13.26.54.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/B6E8F17E-56E5-4194-A786-95B17889088E 2026-12-19 às 13.27.04.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/6B9F9048-0221-4C16-AA2C-4AB103C8E775 2026-12-19 às 13.27.16.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/E2187163-1806-40B1-A089-D2404255AAF1 2026-12-19 às 13.27.34.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/DADB5E9D-1196-48C5-8157-378B50D34737 2026-12-19 às 13.27.48.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/835F12A2-4D9A-417D-8E3B-DBBBFAD28CA4 2026-12-19 às 13.28.12.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/F7BFC4D6-CD79-4546-A855-35D8E9321DBF 2026-12-19 às 13.28.20.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/3B5807FD-20E4-4A8F-A984-6BFBE5CE7346 2026-12-19 às 13.28.28.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/D6EB84C3-4FE6-4A63-B36C-1BE60FFE3C5C 2026-12-19 às 13.28.36.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/E36EFBC1-9D87-46EE-8B92-60EB2CABAD8E 2026-12-19 às 13.28.42.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/AE7AE84B-9F35-49EE-B639-DE3CB0A3886E 2026-12-19 às 13.28.51.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/0AE36D0D-EC87-4B83-BE63-D1ED4BA1697E 2026-12-19 às 13.29.01.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/10C03407-A84C-4BC1-8D0A-390C80CB52AA 2026-12-19 às 13.29.11.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/7B940255-67C2-4960-B14D-3B216C783184 2026-12-19 às 13.29.25.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-20",
+    "nome": "Trilogia Fronteiras do Universo (Box)",
+    "autor": "Philip Pullman",
+    "categorias": [
+      "ficção",
+      "especiais"
+    ],
+    "categoria": "ficção",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Box com a trilogia completa (A Bússola de Ouro, A Faca Sutil e A Luneta Âmbar), acompanhando Lyra e Will em uma jornada épica por mundos paralelos marcada por ciência, filosofia e fantasia.",
+    "imagens": {
+      "frente": "images/fotos-livros/F9FF139A-343A-46D2-86A3-1066AD1F6E71 2026-12-19 às 13.30.18.jpeg",
+      "verso": "",
+      "lombada1": "images/fotos-livros/B6B47271-169B-41D3-87EB-1E102F4569FD 2026-12-19 às 13.30.42.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-21",
+    "nome": "Apologia da História ou O Ofício de Historiador",
+    "autor": "Marc Bloch",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Obra clássica sobre metodologia histórica em que Marc Bloch reflete sobre o que é a história, como o historiador trabalha com fontes e por que compreender o passado é essencial para entender o presente.",
+    "imagens": {
+      "frente": "images/fotos-livros/494AB93C-59D7-48F7-B051-9037A7BE4FBC 2026-12-19 às 13.32.39.jpeg",
+      "verso": "images/fotos-livros/FEC111D8-1DFB-4725-93E2-1648BB7E6109 2026-12-19 às 13.32.59.jpeg",
+      "lombada1": "images/fotos-livros/8E9210A4-2542-4F98-BF11-AECAA50AD059 2026-12-19 às 13.32.47.jpeg",
+      "lombada2": "images/fotos-livros/CD337799-43C8-40CE-A431-AC761C340EE9 2026-12-19 às 13.33.06.jpeg",
+      "folhas": "images/fotos-livros/DCE41AEA-806E-467C-922F-E7C6CA3A35A7 2026-12-19 às 13.33.29.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/8189F6E7-C06D-4426-A85B-C87164934B20 2026-12-19 às 13.33.52.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/568109DE-B929-4CBE-B178-5352F87B477F 2026-12-19 às 13.34.18.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/DBAFFA99-47D9-48AB-B8C5-1E462C8DCE84 2026-12-19 às 13.34.52.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-22",
+    "nome": "História da Filosofia Ocidental (Box com 3 volumes)",
+    "autor": "Bertrand Russell",
+    "categorias": [
+      "filosofia",
+      "especiais"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Panorama monumental da filosofia ocidental — dividida em Filosofia Antiga, Católica e Moderna — escrita por Bertrand Russell com clareza, ironia e contextualização histórica e política.",
+    "imagens": {
+      "frente": "images/fotos-livros/E4B17FD1-2E9A-48F1-AC8E-3E4BA034DBFF 2026-12-19 às 13.36.59.jpeg",
+      "verso": "",
+      "lombada1": "images/fotos-livros/D109D782-A91B-4CEE-8DD3-94B2E90DC80C 2026-12-19 às 13.38.12.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-23",
+    "nome": "As Leis do Acaso",
+    "autor": "Robert Matthews",
+    "categorias": [
+      "ciência"
+    ],
+    "categoria": "ciência",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Introdução envolvente à teoria da probabilidade e à estatística, mostrando como a matemática do acaso ajuda a tomar decisões melhores e a evitar armadilhas intuitivas no cotidiano.",
+    "imagens": {
+      "frente": "images/fotos-livros/6D90E253-EA4E-48B6-9993-9C0748844B0A 2026-12-19 às 13.45.48.jpeg",
+      "verso": "images/fotos-livros/B2898558-9AAC-4564-8D65-9810BEB6866F 2026-12-19 às 13.46.25.jpeg",
+      "lombada1": "images/fotos-livros/E21F7EDF-E4A3-44EE-9B9F-EDBE0BCD625E 2026-12-19 às 13.45.57.jpeg",
+      "lombada2": "images/fotos-livros/362D97F1-A7F2-4658-8B07-EA37DE7EF6B1 2026-12-19 às 13.46.30.jpeg",
+      "folhas": "images/fotos-livros/1A08D21B-EA9F-4501-8D88-7BFEE8D59EC0 2026-12-19 às 13.46.55.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/C931CF1B-20AE-4CCC-AFEC-DB48B780A92A 2026-12-19 às 13.47.02.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-24",
+    "nome": "Trilogia Jogos Vorazes (Jogos Vorazes, Em Chamas e A Esperança)",
+    "autor": "Suzanne Collins",
+    "categorias": [
+      "ficção"
+    ],
+    "categoria": "ficção",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Trilogia distópica completa que acompanha Katniss Everdeen em uma sociedade totalitária onde jovens são obrigados a lutar até a morte em arenas televisionadas, desencadeando uma rebelião.",
+    "imagens": {
+      "frente": "images/fotos-livros/780DAEE6-5A0E-4AE8-941E-8168163B7AF5 2026-12-19 às 13.48.00.jpeg",
+      "verso": "",
+      "lombada1": "images/fotos-livros/5AA9521D-F3B8-404D-9843-AAAEF1CFBE75 2026-12-19 às 13.48.12.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-25",
+    "nome": "A Parábola do Semeador & A Parábola dos Talentos (Semente da Terra Vols. 1 e 2)",
+    "autor": "Octavia E. Butler",
+    "categorias": [
+      "ficção"
+    ],
+    "categoria": "ficção",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Duologia de ficção científica distópica que acompanha Lauren Olamina em uma América em colapso social e ambiental, enquanto ela cria uma nova filosofia de sobrevivência e esperança chamada Semente da Terra.",
+    "imagens": {
+      "frente": "images/fotos-livros/1B0D0D8B-D234-46FE-824C-50C66DD69B50 2026-12-19 às 13.55.57.jpeg",
+      "verso": "",
+      "lombada1": "",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-26",
+    "nome": "O Mito da Caverna (Edipro)",
+    "autor": "Platão",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Edição dedicada à famosa alegoria de A República, em que Platão ilustra a diferença entre o mundo das aparências sensíveis e o conhecimento verdadeiro alcançado pela razão filosófica.",
+    "imagens": {
+      "frente": "images/fotos-livros/3758A176-E851-4201-8281-A272C7AE121B 2026-12-19 às 13.57.38.jpeg",
+      "verso": "",
+      "lombada1": "images/fotos-livros/6EDA2426-E007-4059-A47A-4D1302BCBCA2 2026-12-19 às 13.57.44.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-27",
+    "nome": "O que é Ciência Afinal?",
+    "autor": "A. F. Chalmers",
+    "categorias": [
+      "ciência",
+      "filosofia"
+    ],
+    "categoria": "ciência",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Introdução clássica à filosofia da ciência que examina criticamente o método científico, passando pelo indutivismo, falsificacionismo de Popper, paradigmas de Kuhn e programas de pesquisa de Lakatos.",
+    "imagens": {
+      "frente": "images/fotos-livros/D34ED96D-78AC-476D-BA68-750EA4EF6BAE 2026-12-19 às 13.59.36.jpeg",
+      "verso": "",
+      "lombada1": "images/fotos-livros/FEBFFD51-65C2-4225-A094-747F5007A3ED 2026-12-19 às 13.59.48.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-28",
+    "nome": "Os Elementos de Euclides: Uma História da Geometria e do Poder das Ideias",
+    "autor": "David Berlinski",
+    "categorias": [
+      "ciência"
+    ],
+    "categoria": "ciência",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Retrato acessível da obra de Euclides e do impacto duradouro da geometria axiomática na matemática, na filosofia e no pensamento científico ocidental.",
+    "imagens": {
+      "frente": "images/fotos-livros/92350660-3299-44E5-9CF7-C63DC3F81060 2026-12-19 às 14.01.33.jpeg",
+      "verso": "images/fotos-livros/319154B5-9C40-4AAA-BFEF-C05E0A689ADC 2026-12-19 às 14.01.53.jpeg",
+      "lombada1": "images/fotos-livros/D42373EF-327E-49E7-A855-2F62CE74F32D 2026-12-19 às 14.01.40.jpeg",
+      "lombada2": "images/fotos-livros/F1C53DE1-1852-4C31-A009-3FBA29670047 2026-12-19 às 14.02.13.jpeg",
+      "folhas": "images/fotos-livros/BC9513E8-5436-4AF9-9B7E-1E945C9B0639 2026-12-19 às 14.02.19.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/F5182E93-2E1C-4625-9DEA-578D7F47A2AD 2026-12-19 às 14.02.26.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/42BB36F7-6BDD-410D-BE90-9A8394BC9CB2 2026-12-19 às 14.02.49.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/B6B347AB-55A3-4484-82B5-64A6E876A89A 2026-12-19 às 14.02.54.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/524DD1F9-8AC2-43D6-92DD-E92C40771851 2026-12-19 às 14.03.16.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/9F3621F3-A0EC-4FB6-9CA4-044D38009CA2 2026-12-19 às 14.03.26.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/530F53ED-F0F9-4E02-965B-892FFE32D298 2026-12-19 às 14.03.47.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/D683D1DC-713C-4947-811D-2DADD71967F6 2026-12-19 às 14.03.52.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-29",
+    "nome": "A Bússola de Ouro (Vol. 1 de Fronteiras do Universo)",
+    "autor": "Philip Pullman",
+    "categorias": [
+      "ficção"
+    ],
+    "categoria": "ficção",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Primeiro volume da trilogia Fronteiras do Universo, em que a jovem Lyra parte para o Ártico para resgatar crianças desaparecidas e descobre segredos sobre o Pó e mundos paralelos.",
+    "imagens": {
+      "frente": "images/fotos-livros/4D764642-1B40-455B-99D0-02DFED53BDE6 2026-12-19 às 14.21.39.jpeg",
+      "verso": "images/fotos-livros/3F330BFA-AAB9-4D56-B0E0-F84BF555DB99 2026-12-19 às 14.31.53.jpeg",
+      "lombada1": "images/fotos-livros/A04A5A1C-54AD-4F71-8E0A-E03549DA8C80 2026-12-19 às 14.21.47.jpeg",
+      "lombada2": "images/fotos-livros/03C8FD64-A238-423E-BA77-C55B3C009052 2026-12-19 às 14.31.59.jpeg",
+      "folhas": "images/fotos-livros/A569804A-AF5F-4D0B-9DB0-1F517A1E6694 2026-12-19 às 14.32.09.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/EFE80FD6-D61E-4D54-A737-BFD66B9CECE4 2026-12-19 às 14.32.14.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/F310829A-2BAB-4081-889F-D0057DE5F446 2026-12-19 às 14.32.42.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/0DA52C9E-B2CB-4D1E-8372-81BA5E39FF18 2026-12-19 às 14.32.48.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/A2268BB1-004F-4429-904F-A7BC0BBE275E 2026-12-19 às 14.33.05.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/32506B98-5560-4E8D-A9AB-24282EC49CFE 2026-12-19 às 14.33.29.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/A65567C1-BED7-41EC-9801-6724A96E0738 2026-12-19 às 14.33.52.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/EB2FEABB-9933-4DC3-B344-A65F90B52D44 2026-12-19 às 14.33.58.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/BF3EE143-D6DE-4968-AE8E-65DE08412F07 2026-12-19 às 14.34.16.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/4DE7AB73-078B-410D-9F70-72839D0F4809 2026-12-19 às 14.34.24.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/3EEA418C-08A1-40E6-BA5E-5AD8503B3BC6 2026-12-19 às 14.34.35.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/A6F79610-A786-4641-B84C-9DC032FAA952 2026-12-19 às 14.34.41.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/1CB72BBB-5B72-4B67-8B55-413FE20BD2DC 2026-12-19 às 14.34.51.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-30",
+    "nome": "Sandman: Edição Definitiva Volume 1",
+    "autor": "Neil Gaiman",
+    "categorias": [
+      "ficção",
+      "especiais"
+    ],
+    "categoria": "ficção",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Edição de luxo que reúne o início da aclamada série em quadrinhos de Neil Gaiman sobre Morpheus, o Senhor dos Sonhos, misturando mitologia, terror, fantasia e drama.",
+    "imagens": {
+      "frente": "images/fotos-livros/31414478-0185-48DE-8E70-6A7802748630 2026-12-19 às 14.22.30.jpeg",
+      "verso": "images/fotos-livros/AD259F43-9748-4FD6-BB58-F54020BA5A0A 2026-12-19 às 14.22.56.jpeg",
+      "lombada1": "images/fotos-livros/AB52982D-F984-498F-8578-201B9EC6A9C4 2026-12-19 às 14.22.37.jpeg",
+      "lombada2": "images/fotos-livros/3EDBD874-DF12-43CD-B88D-888F816E75CB 2026-12-19 às 14.23.02.jpeg",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-31",
+    "nome": "O Livro da Filosofia (As Grandes Ideias de Todos os Tempos)",
+    "autor": "Globo Livros",
+    "categorias": [
+      "filosofia",
+      "especiais"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Guia visual ilustrado que resume mais de cem ideias e pensadores essenciais da filosofia mundial, da Antiguidade ao século XXI, com diagramas e citações comentadas.",
+    "imagens": {
+      "frente": "images/fotos-livros/7F12E14F-FE38-40CE-97FF-849DDD4E90C6 2026-12-19 às 14.23.47.jpeg",
+      "verso": "",
+      "lombada1": "images/fotos-livros/86ACF5DC-547C-4B4F-8259-C6C1D8942EBB 2026-12-19 às 14.24.12.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-32",
+    "nome": "Se Liga na Filosofia",
+    "autor": "Globo Livros",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Livro introdutório e visual sobre grandes questões filosóficas — verdade, razão, ética e existência — pensado para despertar a curiosidade de forma leve e direta.",
+    "imagens": {
+      "frente": "images/fotos-livros/8F2B71F2-DE36-4288-9DAC-82BF7C76D281 2026-12-19 às 14.25.56.jpeg",
+      "verso": "images/fotos-livros/9AD2A3D9-593A-4E70-91E5-976FBFEE66EF 2026-12-19 às 14.26.17.jpeg",
+      "lombada1": "images/fotos-livros/8C21EC5D-70F7-4AB2-8888-A6322134460F 2026-12-19 às 14.26.10.jpeg",
+      "lombada2": "images/fotos-livros/ABCCA60B-0835-4D9F-A187-D62E684684B4 2026-12-19 às 14.26.27.jpeg",
+      "folhas": "images/fotos-livros/B41B8221-75DC-4A45-8229-34578F1B58F2 2026-12-19 às 14.26.39.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/B570950A-9E53-46A3-9F7B-CB39BAB962B5 2026-12-19 às 14.26.49.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/29D83E62-36E6-4CB7-BA1B-9EE72E5C923C 2026-12-19 às 14.27.08.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/466A6CAA-6B3F-4532-8452-ADC31B5A3901 2026-12-19 às 14.27.14.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/DAF54B2B-54E4-465C-A201-F22BB824F08E 2026-12-19 às 14.27.24.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/210E8C70-C682-4233-82BC-4487FFD04EA2 2026-12-19 às 14.27.31.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/421D5B48-97E3-43CA-98A7-33D2A9F0B7FE 2026-12-19 às 14.27.53.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/6F75562B-01DC-463D-ADE6-638B333F7D09 2026-12-19 às 14.28.06.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/B10203D1-85DE-4CE0-B79D-C5D9319A08FD 2026-12-19 às 14.28.28.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/AE2CF59B-C1B4-4070-B7E2-B689844227B4 2026-12-19 às 14.28.40.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/721D1926-419A-4291-B140-9D7C9604A424 2026-12-19 às 14.29.04.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/6B0F1D1E-A588-43D0-A772-D5D74EDED39D 2026-12-19 às 14.29.10.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-33",
+    "nome": "Coleção Friedrich Nietzsche (Companhia das Letras + Box Biblioteca Nietzsche + Dicionário)",
+    "autor": "Friedrich Nietzsche",
+    "categorias": [
+      "filosofia",
+      "especiais"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Conjunto de obras de Nietzsche incluindo Aurora, A Gaia Ciência, Humano, Demasiado Humano, O Caso Wagner, Genealogia da Moral, O Nascimento da Tragédia, Ecce Homo, Dicionário Nietzsche e o box Biblioteca Nietzsche.",
+    "imagens": {
+      "frente": "images/fotos-livros/ACBB53B9-C84E-431A-B234-9479BFE60892 2026-12-19 às 14.36.11.jpeg",
+      "verso": "",
+      "lombada1": "",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-34",
+    "nome": "Onze Lições Sobre a Virtude (Comentário ao Segundo Livro da Ética de Aristóteles)",
+    "autor": "Santo Tomás de Aquino",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Comentário filosófico de Tomás de Aquino sobre a ética aristotélica das virtudes, explorando como hábitos morais, razão prática e caráter conduzem à vida virtuosa.",
+    "imagens": {
+      "frente": "images/fotos-livros/D223C838-45DB-4314-8022-AC14B33847E4 2026-12-19 às 14.37.28.jpeg",
+      "verso": "images/fotos-livros/157811F4-3E91-4E23-A4B1-C8F28B2F39D4 2026-12-19 às 14.37.51.jpeg",
+      "lombada1": "images/fotos-livros/D220A25C-A0F4-4339-BA35-E00B4FFD15E9 2026-12-19 às 14.37.39.jpeg",
+      "lombada2": "images/fotos-livros/2FA91D3E-885F-4C69-8BB5-ECE77D70CE31 2026-12-19 às 14.38.00.jpeg",
+      "folhas": "images/fotos-livros/A0E50E9B-A675-4294-859B-79B1EF8368A6 2026-12-19 às 14.38.09.jpeg",
+      "detalhes": [
+        {
+          "url": "images/fotos-livros/3D5D8FF7-13BB-45F6-BE08-5B5A98C82525 2026-12-19 às 14.38.18.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/6C8D77FF-6722-4E09-B095-739ACDD850E5 2026-12-19 às 14.38.34.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        },
+        {
+          "url": "images/fotos-livros/F30B2866-F993-400A-BEDC-3A3D2B677901 2026-12-19 às 14.38.41.jpeg",
+          "legenda": "Foto adicional do exemplar."
+        }
+      ]
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-35",
+    "nome": "O Senhor dos Anéis (Box com 3 volumes)",
+    "autor": "J. R. R. Tolkien",
+    "categorias": [
+      "ficção",
+      "especiais"
+    ],
+    "categoria": "ficção",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Edição em box da obra-prima da fantasia épica que narra a jornada de Frodo Bolseiro e da Sociedade do Anel para destruir o Um Anel e derrotar Sauron na Terra-média.",
+    "imagens": {
+      "frente": "images/fotos-livros/32847DE3-8C2D-46B2-B885-789E9D3D9DEE 2026-12-19 às 14.39.53.jpeg",
+      "verso": "",
+      "lombada1": "",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
   }
 ]
