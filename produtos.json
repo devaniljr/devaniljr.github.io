@@ -439,7 +439,28 @@
     "imagens": {
       "frente": "images/fotos-livros/2C6CFF73-024B-4B4F-A189-DD170E825600 2026-12-19 às 11.57.39.jpeg",
       "verso": "",
-      "lombada1": "images/fotos-livros/957E8478-8692-4F0D-B051-50F20FDA4255 2026-12-19 às 11.58.04.jpeg",
+      "lombada1": "",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-80",
+    "nome": "Ser e Tempo (10ª edição)",
+    "autor": "Martin Heidegger",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Obra fundamental em que Martin Heidegger investiga o sentido do ser a partir da existência humana.",
+    "imagens": {
+      "frente": "images/fotos-livros/957E8478-8692-4F0D-B051-50F20FDA4255 2026-12-19 às 11.58.04.jpeg",
+      "verso": "",
+      "lombada1": "",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
