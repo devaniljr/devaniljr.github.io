@@ -327,13 +327,13 @@
       "filosofia"
     ],
     "categoria": "filosofia",
-    "valor": null,
-    "estado": "Seminovo",
+    "valor": 30,
+    "estado": "",
     "descricao": "Texto central da filosofia ocidental no qual Aristóteles investiga o ser enquanto ser, as causas primeiras, a substância, a potência e o ato, lançando as bases da ontologia clássica.",
     "imagens": {
       "frente": "images/fotos-livros/D48710EA-CA3C-4DEB-8E31-1E54C8D2C58A 2026-11-15 às 16.05.23.jpeg",
-      "verso": "",
-      "lombada1": "images/fotos-livros/C8A4C6E5-A60E-44B6-8DD6-E96E0AB4DCC9 2026-11-15 às 16.05.31.jpeg",
+      "verso": "images/fotos-livros/C8A4C6E5-A60E-44B6-8DD6-E96E0AB4DCC9 2026-11-15 às 16.05.31.jpeg",
+      "lombada1": "",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
