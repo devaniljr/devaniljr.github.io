@@ -263,15 +263,15 @@
       "ciência"
     ],
     "categoria": "ciência",
-    "valor": null,
-    "estado": "Seminovo",
+    "valor": 35,
+    "estado": "",
     "descricao": "Um fascinante mergulho histórico que mostra como vírus, bactérias e parasitas influenciaram guerras, migrações, costumes e o próprio rumo da civilização humana ao longo dos séculos.",
     "imagens": {
       "frente": "images/fotos-livros/468EAF58-B377-4369-BF50-E36BF7B707F9 2026-11-15 às 16.01.45.jpeg",
-      "verso": "images/fotos-livros/780A2DA4-479F-488A-A35B-9762B08128A6 2026-11-15 às 16.02.10.jpeg",
-      "lombada1": "images/fotos-livros/813A204A-97BD-4A7C-BB90-EC3B00C114EE 2026-11-15 às 16.01.56.jpeg",
+      "verso": "images/fotos-livros/813A204A-97BD-4A7C-BB90-EC3B00C114EE 2026-11-15 às 16.01.56.jpeg",
+      "lombada1": "",
       "lombada2": "",
-      "folhas": "",
+      "folhas": "images/fotos-livros/780A2DA4-479F-488A-A35B-9762B08128A6 2026-11-15 às 16.02.10.jpeg",
       "detalhes": []
     },
     "vendido": false
