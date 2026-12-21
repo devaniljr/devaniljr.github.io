@@ -5,7 +5,7 @@
 
 // Configurações Globais
 const CONFIG = {
-  WHATSAPP_NUMBER: '5569993306972',
+  WHATSAPP_LINK: 'https://wa.me/message/J35MROUDUL3YF1',
   STORAGE_CART_KEY: 'lojinha_dev_cart_v1',
   STORAGE_CIDADE_KEY: 'lojinha_dev_cidade_v1',
   DATA_URL: './produtos.json',
@@ -559,7 +559,7 @@ function checkoutCartViaWhatsApp() {
 
 function sendWhatsAppMessage(text) {
   const encodedText = encodeURIComponent(text);
-  const url = `https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodedText}`;
+  const url = `${CONFIG.WHATSAPP_LINK}?text=${encodedText}`;
   window.open(url, '_blank', 'noopener,noreferrer');
 }
 

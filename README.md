@@ -124,8 +124,7 @@ O GitHub Actions irá publicar apenas a loja pública no GitHub Pages automatica
 
 ## 📱 Configuração do WhatsApp
 
-O número configurado é:
-- **DDD + Número:** `(69) 99330-6972` (formato internacional: `5569993306972`)
+O link de contato configurado é `https://wa.me/message/J35MROUDUL3YF1`.
 
 Quando o cliente clica em **"Finalizar Pedido no WhatsApp"** ou **"Comprar agora pelo WhatsApp"**, a mensagem é montada perfeitamente:
 
