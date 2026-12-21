@@ -20,7 +20,7 @@ Projetada especialmente para deploy no **GitHub Pages**, com um **painel adminis
 - **Compra Imediata ou Sacola:**
   - Botão *"Comprar agora pelo WhatsApp"* direto na ficha do livro.
   - Sacola de compras persistida no `localStorage` do navegador.
-- **Checkout Inteligente no WhatsApp (Número `69993306972`):**
+- **Checkout Inteligente pelo link do WhatsApp:**
   - Gera uma mensagem estruturada com o resumo do pedido (títulos, valores individuais, valor total, nome e CEP para frete).
 - **Busca e Ordenação:** Pesquisa por título, autor e ordenação por preço.
 
