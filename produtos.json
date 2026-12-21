@@ -306,8 +306,8 @@
       "concursos"
     ],
     "categoria": "filosofia",
-    "valor": null,
-    "estado": "Seminovo",
+    "valor": 50,
+    "estado": "",
     "descricao": "Enciclopédia de referência fundamental para ciência política, direito e ciências sociais, reunindo verbetes detalhados sobre conceitos, instituições, ideologias e pensadores políticos.",
     "imagens": {
       "frente": "images/fotos-livros/2721F96D-4672-4E20-8730-ADC903326318 2026-11-15 às 16.03.34.jpeg",
