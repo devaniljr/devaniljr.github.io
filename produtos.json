@@ -249,31 +249,56 @@
       "frente": "images/fotos-livros/C4E5FFDD-617D-49D4-9C9D-64EDD6747577 2026-11-15 às 16.01.08.jpeg",
       "verso": "images/fotos-livros/AE4FB81F-80DF-4DA2-A8CB-05A0D647DF8E 2026-11-15 às 16.01.25.jpeg",
       "lombada1": "images/fotos-livros/912D92B2-C74F-4E29-840F-AD2E9F42798D 2026-11-15 às 16.01.16.jpeg",
-      "lombada2": "images/fotos-livros/468EAF58-B377-4369-BF50-E36BF7B707F9 2026-11-15 às 16.01.45.jpeg",
-      "folhas": "images/fotos-livros/813A204A-97BD-4A7C-BB90-EC3B00C114EE 2026-11-15 às 16.01.56.jpeg",
-      "detalhes": [
-        {
-          "url": "images/fotos-livros/780A2DA4-479F-488A-A35B-9762B08128A6 2026-11-15 às 16.02.10.jpeg",
-          "legenda": "Foto adicional do exemplar."
-        },
-        {
-          "url": "images/fotos-livros/62E9BABD-46E4-48EF-A80D-7FE403D3ABB8 2026-11-15 às 16.02.29.jpeg",
-          "legenda": "Foto adicional do exemplar."
-        },
-        {
-          "url": "images/fotos-livros/9A68AAF0-70EE-4A4B-A408-B7E20B7A041F 2026-11-15 às 16.02.36.jpeg",
-          "legenda": "Foto adicional do exemplar."
-        },
-        {
-          "url": "images/fotos-livros/9C54E9F8-83C2-4D8A-A1B1-0EAAAEF50B7A 2026-11-15 às 16.02.51.jpeg",
-          "legenda": "Foto adicional do exemplar."
-        }
-      ]
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
     },
     "vendido": false
   },
   {
     "id": "livro-lote-02",
+    "nome": "A História da Humanidade Contada pelos Vírus",
+    "autor": "Stefan Cunha Ujvari",
+    "categorias": [
+      "ciência"
+    ],
+    "categoria": "ciência",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Um fascinante mergulho histórico que mostra como vírus, bactérias e parasitas influenciaram guerras, migrações, costumes e o próprio rumo da civilização humana ao longo dos séculos.",
+    "imagens": {
+      "frente": "images/fotos-livros/468EAF58-B377-4369-BF50-E36BF7B707F9 2026-11-15 às 16.01.45.jpeg",
+      "verso": "images/fotos-livros/780A2DA4-479F-488A-A35B-9762B08128A6 2026-11-15 às 16.02.10.jpeg",
+      "lombada1": "images/fotos-livros/813A204A-97BD-4A7C-BB90-EC3B00C114EE 2026-11-15 às 16.01.56.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-03",
+    "nome": "Sobre a Morte: Pensamentos e Conclusões Sobre as Últimas Coisas",
+    "autor": "Arthur Schopenhauer",
+    "categorias": [
+      "filosofia"
+    ],
+    "categoria": "filosofia",
+    "valor": null,
+    "estado": "Seminovo",
+    "descricao": "Coletânea de reflexões filosóficas em que Schopenhauer aborda a finitude humana, o medo da morte, a essência da existência e a consciência diante do inevitável.",
+    "imagens": {
+      "frente": "images/fotos-livros/62E9BABD-46E4-48EF-A80D-7FE403D3ABB8 2026-11-15 às 16.02.29.jpeg",
+      "verso": "images/fotos-livros/9C54E9F8-83C2-4D8A-A1B1-0EAAAEF50B7A 2026-11-15 às 16.02.51.jpeg",
+      "lombada1": "images/fotos-livros/9A68AAF0-70EE-4A4B-A408-B7E20B7A041F 2026-11-15 às 16.02.36.jpeg",
+      "lombada2": "",
+      "folhas": "",
+      "detalhes": []
+    },
+    "vendido": false
+  },
+  {
+    "id": "livro-lote-04",
     "nome": "Dicionário de Política (Vols. 1 e 2 · 13ª ed.)",
     "autor": "Norberto Bobbio, Nicola Matteucci e Gianfranco Pasquino",
     "categorias": [
@@ -295,7 +320,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-03",
+    "id": "livro-lote-05",
     "nome": "Metafísica",
     "autor": "Aristóteles (Trad. Edson Bini)",
     "categorias": [
@@ -316,7 +341,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-04",
+    "id": "livro-lote-06",
     "nome": "Diário Estoico: 366 Lições Sobre Sabedoria, Perseverança e a Arte de Viver",
     "autor": "Ryan Holiday e Stephen Hanselman",
     "categorias": [
@@ -337,7 +362,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-05",
+    "id": "livro-lote-07",
     "nome": "O Pequeno Manual Estoico",
     "autor": "Jonas Salzgeber",
     "categorias": [
@@ -358,7 +383,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-06",
+    "id": "livro-lote-08",
     "nome": "Harry Potter (Pedra Filosofal, Câmara Secreta e Prisioneiro de Azkaban)",
     "autor": "J. K. Rowling",
     "categorias": [
@@ -379,7 +404,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-07",
+    "id": "livro-lote-09",
     "nome": "Nietzsche Hoje: Sobre os Desafios da Vida Contemporânea",
     "autor": "Viviane Mosé",
     "categorias": [
@@ -400,7 +425,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-08",
+    "id": "livro-lote-10",
     "nome": "No que Acredito",
     "autor": "Bertrand Russell",
     "categorias": [
@@ -421,7 +446,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-09",
+    "id": "livro-lote-11",
     "nome": "Trilogia da Fundação",
     "autor": "Isaac Asimov",
     "categorias": [
@@ -443,7 +468,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-10",
+    "id": "livro-lote-12",
     "nome": "A Origem das Espécies (Edipro)",
     "autor": "Charles Darwin",
     "categorias": [
@@ -465,7 +490,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-11",
+    "id": "livro-lote-13",
     "nome": "Iniciação à Lógica Matemática",
     "autor": "Edgard de Alencar Filho",
     "categorias": [
@@ -487,7 +512,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-12",
+    "id": "livro-lote-14",
     "nome": "As Razões do Amor",
     "autor": "Harry G. Frankfurt",
     "categorias": [
@@ -508,7 +533,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-13",
+    "id": "livro-lote-15",
     "nome": "Saúde Emocional: Como Não Pirar em Tempos Instáveis",
     "autor": "Ilana Pinsky e Marcelo Ribeiro",
     "categorias": [
@@ -521,7 +546,7 @@
     "imagens": {
       "frente": "images/fotos-livros/56E2E83C-6229-49C1-B77B-0E9464E4DF3E 2026-12-19 às 12.01.36.jpeg",
       "verso": "",
-      "lombada1": "images/fotos-livros/8131C439-2E6B-441F-A317-AF8F9C0A806F 2026-12-19 às 12.01.51.jpeg",
+      "lombada1": "",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -529,7 +554,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-14",
+    "id": "livro-lote-16",
     "nome": "Introdução à Análise Argumentativa: Teoria e Prática",
     "autor": "Marcus Sacrini",
     "categorias": [
@@ -540,9 +565,9 @@
     "estado": "Seminovo",
     "descricao": "Manual prático para identificar, reconstruir e avaliar argumentos em textos filosóficos, acadêmicos e cotidianos, fortalecendo o raciocínio crítico.",
     "imagens": {
-      "frente": "images/fotos-livros/FCB27256-4D2F-42EA-9905-0FF0181CCF9A 2026-12-19 às 12.01.59.jpeg",
+      "frente": "images/fotos-livros/8131C439-2E6B-441F-A317-AF8F9C0A806F 2026-12-19 às 12.01.51.jpeg",
       "verso": "",
-      "lombada1": "images/fotos-livros/6BFF2A8B-CDAA-424F-900D-41FBE1644B28 2026-12-19 às 12.02.20.jpeg",
+      "lombada1": "images/fotos-livros/FCB27256-4D2F-42EA-9905-0FF0181CCF9A 2026-12-19 às 12.01.59.jpeg",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -550,7 +575,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-15",
+    "id": "livro-lote-17",
     "nome": "O Programador Pragmático: De Aprendiz a Mestre",
     "autor": "Andrew Hunt e David Thomas",
     "categorias": [
@@ -561,9 +586,9 @@
     "estado": "Seminovo",
     "descricao": "Clássico indispensável da engenharia de software com conselhos práticos sobre código limpo, automação, depuração, arquitetura e carreira de desenvolvedor.",
     "imagens": {
-      "frente": "images/fotos-livros/3C251F58-704F-4605-9ABF-B3191F983787 2026-12-19 às 12.02.30.jpeg",
+      "frente": "images/fotos-livros/6BFF2A8B-CDAA-424F-900D-41FBE1644B28 2026-12-19 às 12.02.20.jpeg",
       "verso": "",
-      "lombada1": "images/fotos-livros/4442DC54-CB2F-4367-AF19-CE0B1A671E3D 2026-12-19 às 12.02.54.jpeg",
+      "lombada1": "images/fotos-livros/3C251F58-704F-4605-9ABF-B3191F983787 2026-12-19 às 12.02.30.jpeg",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -571,7 +596,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-16",
+    "id": "livro-lote-18",
     "nome": "Código Limpo: Habilidades Práticas do Agile Software",
     "autor": "Robert C. Martin",
     "categorias": [
@@ -582,9 +607,9 @@
     "estado": "Seminovo",
     "descricao": "Referência fundamental para programadores que desejam escrever código legível, testável e sustentável, com princípios, heurísticas e estudos de caso reais.",
     "imagens": {
-      "frente": "images/fotos-livros/D6810201-1323-496C-82FA-710883B6D262 2026-12-19 às 12.03.01.jpeg",
+      "frente": "images/fotos-livros/4442DC54-CB2F-4367-AF19-CE0B1A671E3D 2026-12-19 às 12.02.54.jpeg",
       "verso": "",
-      "lombada1": "images/fotos-livros/ABB26861-4209-4434-9400-FDD893B73829 2026-12-19 às 12.03.14.jpeg",
+      "lombada1": "images/fotos-livros/D6810201-1323-496C-82FA-710883B6D262 2026-12-19 às 12.03.01.jpeg",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -592,7 +617,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-17",
+    "id": "livro-lote-19",
     "nome": "Arquitetura Limpa: O Guia do Artesão para Estrutura e Design de Software",
     "autor": "Robert C. Martin",
     "categorias": [
@@ -603,9 +628,9 @@
     "estado": "Seminovo",
     "descricao": "Apresenta princípios universais de arquitetura de software — como SOLID, separação de responsabilidades e independência de frameworks — para construir sistemas duradouros.",
     "imagens": {
-      "frente": "images/fotos-livros/4A575839-7AE1-4399-BA3A-39B31CDA3E7E 2026-12-19 às 12.03.21.jpeg",
+      "frente": "images/fotos-livros/ABB26861-4209-4434-9400-FDD893B73829 2026-12-19 às 12.03.14.jpeg",
       "verso": "",
-      "lombada1": "images/fotos-livros/8A1029FF-696B-423C-BD20-C7B8B398642B 2026-12-19 às 12.03.35.jpeg",
+      "lombada1": "images/fotos-livros/4A575839-7AE1-4399-BA3A-39B31CDA3E7E 2026-12-19 às 12.03.21.jpeg",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -613,7 +638,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-18",
+    "id": "livro-lote-20",
     "nome": "Automate the Boring Stuff with Python (2nd Edition)",
     "autor": "Al Sweigart",
     "categorias": [
@@ -624,9 +649,9 @@
     "estado": "Seminovo",
     "descricao": "Guia prático em inglês para aprender Python automatizando tarefas reais do dia a dia, como manipular planilhas, PDFs, e-mails e páginas web.",
     "imagens": {
-      "frente": "images/fotos-livros/F168AC38-8896-4A09-B8BF-B9572531FB26 2026-12-19 às 12.03.43.jpeg",
+      "frente": "images/fotos-livros/8A1029FF-696B-423C-BD20-C7B8B398642B 2026-12-19 às 12.03.35.jpeg",
       "verso": "",
-      "lombada1": "images/fotos-livros/E089E944-292D-4732-96D8-03AC9D80A421 2026-12-19 às 12.04.07.jpeg",
+      "lombada1": "images/fotos-livros/F168AC38-8896-4A09-B8BF-B9572531FB26 2026-12-19 às 12.03.43.jpeg",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -634,7 +659,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-19",
+    "id": "livro-lote-21",
     "nome": "Introduction to Logic (2nd Edition)",
     "autor": "Harry J. Gensler",
     "categorias": [
@@ -648,7 +673,7 @@
     "imagens": {
       "frente": "images/fotos-livros/0383C234-77C2-45B6-AFDC-B4E343E2659E 2026-12-19 às 12.04.19.jpeg",
       "verso": "",
-      "lombada1": "",
+      "lombada1": "images/fotos-livros/E089E944-292D-4732-96D8-03AC9D80A421 2026-12-19 às 12.04.07.jpeg",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -656,7 +681,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-20",
+    "id": "livro-lote-22",
     "nome": "Use a Cabeça! Padrões de Projetos (Design Patterns, 2ª ed.)",
     "autor": "Eric Freeman, Elisabeth Freeman, Kathy Sierra e Bert Bates",
     "categorias": [
@@ -677,7 +702,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-21",
+    "id": "livro-lote-23",
     "nome": "Apologia de Sócrates (Edipro)",
     "autor": "Platão",
     "categorias": [
@@ -698,7 +723,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-22",
+    "id": "livro-lote-24",
     "nome": "Ciência e Pseudociência: Por Que Acreditamos Apenas Naquilo em Que Queremos Acreditar",
     "autor": "Ronaldo Pilati",
     "categorias": [
@@ -719,7 +744,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-23",
+    "id": "livro-lote-25",
     "nome": "A Divina Comédia de Dante (Box)",
     "autor": "Dante Alighieri",
     "categorias": [
@@ -741,7 +766,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-24",
+    "id": "livro-lote-26",
     "nome": "Contra-História da Filosofia — Vol. 1: As Sabedorias Antigas",
     "autor": "Michel Onfray",
     "categorias": [
@@ -762,7 +787,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-25",
+    "id": "livro-lote-27",
     "nome": "A History of Philosophy — Vol. I: Greece and Rome",
     "autor": "Frederick Copleston, S.J.",
     "categorias": [
@@ -783,7 +808,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-26",
+    "id": "livro-lote-28",
     "nome": "História das Epidemias",
     "autor": "Stefan Cunha Ujvari",
     "categorias": [
@@ -804,7 +829,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-27",
+    "id": "livro-lote-29",
     "nome": "Como as Democracias Morrem",
     "autor": "Steven Levitsky e Daniel Ziblatt",
     "categorias": [
@@ -826,7 +851,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-28",
+    "id": "livro-lote-30",
     "nome": "Da Alma (De Anima)",
     "autor": "Aristóteles (Trad. Edson Bini)",
     "categorias": [
@@ -847,7 +872,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-29",
+    "id": "livro-lote-31",
     "nome": "Ciência no Cotidiano: Viva a Razão. Abaixo a Ignorância!",
     "autor": "Natalia Pasternak e Carlos Orsi",
     "categorias": [
@@ -860,7 +885,7 @@
     "imagens": {
       "frente": "images/fotos-livros/835F12A2-4D9A-417D-8E3B-DBBBFAD28CA4 2026-12-19 às 13.28.12.jpeg",
       "verso": "",
-      "lombada1": "images/fotos-livros/F7BFC4D6-CD79-4546-A855-35D8E9321DBF 2026-12-19 às 13.28.20.jpeg",
+      "lombada1": "",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -868,7 +893,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-30",
+    "id": "livro-lote-32",
     "nome": "Regras da Comida: Um Manual da Sabedoria Alimentar",
     "autor": "Michael Pollan",
     "categorias": [
@@ -879,9 +904,9 @@
     "estado": "Seminovo",
     "descricao": "Guia prático e conciso com regras simples para comer melhor e fazer escolhas alimentares mais conscientes no dia a dia.",
     "imagens": {
-      "frente": "images/fotos-livros/3B5807FD-20E4-4A8F-A984-6BFBE5CE7346 2026-12-19 às 13.28.28.jpeg",
+      "frente": "images/fotos-livros/F7BFC4D6-CD79-4546-A855-35D8E9321DBF 2026-12-19 às 13.28.20.jpeg",
       "verso": "",
-      "lombada1": "images/fotos-livros/D6EB84C3-4FE6-4A63-B36C-1BE60FFE3C5C 2026-12-19 às 13.28.36.jpeg",
+      "lombada1": "images/fotos-livros/3B5807FD-20E4-4A8F-A984-6BFBE5CE7346 2026-12-19 às 13.28.28.jpeg",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -889,7 +914,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-31",
+    "id": "livro-lote-33",
     "nome": "Doenças e Curas: O Brasil nos Primeiros Séculos",
     "autor": "Cristina Gurgel",
     "categorias": [
@@ -900,9 +925,9 @@
     "estado": "Seminovo",
     "descricao": "Estudo histórico sobre as doenças que atingiram o Brasil colonial e as práticas médicas indígenas, africanas e europeias usadas para enfrentá-las.",
     "imagens": {
-      "frente": "images/fotos-livros/E36EFBC1-9D87-46EE-8B92-60EB2CABAD8E 2026-12-19 às 13.28.42.jpeg",
+      "frente": "images/fotos-livros/D6EB84C3-4FE6-4A63-B36C-1BE60FFE3C5C 2026-12-19 às 13.28.36.jpeg",
       "verso": "",
-      "lombada1": "images/fotos-livros/AE7AE84B-9F35-49EE-B639-DE3CB0A3886E 2026-12-19 às 13.28.51.jpeg",
+      "lombada1": "images/fotos-livros/E36EFBC1-9D87-46EE-8B92-60EB2CABAD8E 2026-12-19 às 13.28.42.jpeg",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -910,7 +935,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-32",
+    "id": "livro-lote-34",
     "nome": "Introdução à Filosofia da Ciência (2ª ed.)",
     "autor": "Alex Rosenberg",
     "categorias": [
@@ -922,9 +947,9 @@
     "estado": "Seminovo",
     "descricao": "Apresentação clara dos principais debates contemporâneos da filosofia da ciência, como explicação científica, leis da natureza, realismo e reducionismo.",
     "imagens": {
-      "frente": "images/fotos-livros/0AE36D0D-EC87-4B83-BE63-D1ED4BA1697E 2026-12-19 às 13.29.01.jpeg",
+      "frente": "images/fotos-livros/AE7AE84B-9F35-49EE-B639-DE3CB0A3886E 2026-12-19 às 13.28.51.jpeg",
       "verso": "",
-      "lombada1": "images/fotos-livros/10C03407-A84C-4BC1-8D0A-390C80CB52AA 2026-12-19 às 13.29.11.jpeg",
+      "lombada1": "images/fotos-livros/0AE36D0D-EC87-4B83-BE63-D1ED4BA1697E 2026-12-19 às 13.29.01.jpeg",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -932,7 +957,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-33",
+    "id": "livro-lote-35",
     "nome": "Prisioneiros da Geografia: 10 Mapas que Explicam Tudo o Que Você Precisa Saber Sobre Política Global",
     "autor": "Tim Marshall",
     "categorias": [
@@ -943,9 +968,9 @@
     "estado": "Seminovo",
     "descricao": "Análise geopolítica acessível que mostra como montanhas, rios, mares e fronteiras continuam determinando conflitos e alianças entre as nações.",
     "imagens": {
-      "frente": "images/fotos-livros/7B940255-67C2-4960-B14D-3B216C783184 2026-12-19 às 13.29.25.jpeg",
+      "frente": "images/fotos-livros/10C03407-A84C-4BC1-8D0A-390C80CB52AA 2026-12-19 às 13.29.11.jpeg",
       "verso": "",
-      "lombada1": "",
+      "lombada1": "images/fotos-livros/7B940255-67C2-4960-B14D-3B216C783184 2026-12-19 às 13.29.25.jpeg",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
@@ -953,7 +978,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-34",
+    "id": "livro-lote-36",
     "nome": "Trilogia Fronteiras do Universo (Box)",
     "autor": "Philip Pullman",
     "categorias": [
@@ -975,7 +1000,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-35",
+    "id": "livro-lote-37",
     "nome": "Apologia da História ou O Ofício de Historiador",
     "autor": "Marc Bloch",
     "categorias": [
@@ -996,7 +1021,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-36",
+    "id": "livro-lote-38",
     "nome": "Correr: O Exercício, a Cidade e o Desafio da Maratona",
     "autor": "Drauzio Varella",
     "categorias": [
@@ -1017,7 +1042,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-37",
+    "id": "livro-lote-39",
     "nome": "Economia: Modo de Usar — Um Guia Básico dos Principais Conceitos Econômicos",
     "autor": "Ha-Joon Chang",
     "categorias": [
@@ -1039,7 +1064,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-38",
+    "id": "livro-lote-40",
     "nome": "Introdução à História do Nosso Tempo",
     "autor": "René Rémond",
     "categorias": [
@@ -1060,7 +1085,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-39",
+    "id": "livro-lote-41",
     "nome": "História da Filosofia Ocidental (Box com 3 volumes)",
     "autor": "Bertrand Russell",
     "categorias": [
@@ -1082,7 +1107,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-40",
+    "id": "livro-lote-42",
     "nome": "As Leis do Acaso",
     "autor": "Robert Matthews",
     "categorias": [
@@ -1103,7 +1128,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-41",
+    "id": "livro-lote-43",
     "nome": "Einstein: Biografia de um Gênio Imperfeito",
     "autor": "David Bodanis",
     "categorias": [
@@ -1124,7 +1149,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-42",
+    "id": "livro-lote-44",
     "nome": "A Guerra dos Mundos",
     "autor": "H. G. Wells",
     "categorias": [
@@ -1145,7 +1170,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-43",
+    "id": "livro-lote-45",
     "nome": "Trilogia Jogos Vorazes (Jogos Vorazes, Em Chamas e A Esperança)",
     "autor": "Suzanne Collins",
     "categorias": [
@@ -1166,7 +1191,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-44",
+    "id": "livro-lote-46",
     "nome": "A Parábola do Semeador & A Parábola dos Talentos (Semente da Terra Vols. 1 e 2)",
     "autor": "Octavia E. Butler",
     "categorias": [
@@ -1187,7 +1212,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-45",
+    "id": "livro-lote-47",
     "nome": "O Mito da Caverna (Edipro)",
     "autor": "Platão",
     "categorias": [
@@ -1208,7 +1233,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-46",
+    "id": "livro-lote-48",
     "nome": "O que é Ciência Afinal?",
     "autor": "A. F. Chalmers",
     "categorias": [
@@ -1230,7 +1255,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-47",
+    "id": "livro-lote-49",
     "nome": "Os Elementos de Euclides: Uma História da Geometria e do Poder das Ideias",
     "autor": "David Berlinski",
     "categorias": [
@@ -1251,7 +1276,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-48",
+    "id": "livro-lote-50",
     "nome": "Hans Jonas e a Filosofia da Mente",
     "autor": "Wellistony C. Viana",
     "categorias": [
@@ -1272,7 +1297,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-49",
+    "id": "livro-lote-51",
     "nome": "Sobre a Brevidade da Vida",
     "autor": "Sêneca",
     "categorias": [
@@ -1293,7 +1318,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-50",
+    "id": "livro-lote-52",
     "nome": "Notas Sobre a Pandemia e Breves Lições para o Mundo Pós-Coronavírus",
     "autor": "Yuval Noah Harari",
     "categorias": [
@@ -1315,7 +1340,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-51",
+    "id": "livro-lote-53",
     "nome": "Segredos da Gravidade: Como os Buracos Negros Influenciam Galáxias, Estrelas e a Vida no Universo",
     "autor": "Caleb Scharf",
     "categorias": [
@@ -1336,7 +1361,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-52",
+    "id": "livro-lote-54",
     "nome": "Conversando Sobre Economia com a Minha Filha",
     "autor": "Yanis Varoufakis",
     "categorias": [
@@ -1357,7 +1382,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-53",
+    "id": "livro-lote-55",
     "nome": "A Bússola de Ouro (Vol. 1 de Fronteiras do Universo)",
     "autor": "Philip Pullman",
     "categorias": [
@@ -1378,7 +1403,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-54",
+    "id": "livro-lote-56",
     "nome": "Sandman: Edição Definitiva Volume 1",
     "autor": "Neil Gaiman",
     "categorias": [
@@ -1400,7 +1425,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-55",
+    "id": "livro-lote-57",
     "nome": "O Livro da Política (As Grandes Ideias de Todos os Tempos)",
     "autor": "Globo Livros",
     "categorias": [
@@ -1422,7 +1447,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-56",
+    "id": "livro-lote-58",
     "nome": "O Livro da Filosofia (As Grandes Ideias de Todos os Tempos)",
     "autor": "Globo Livros",
     "categorias": [
@@ -1444,7 +1469,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-57",
+    "id": "livro-lote-59",
     "nome": "Se Liga na Filosofia",
     "autor": "Globo Livros",
     "categorias": [
@@ -1465,7 +1490,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-58",
+    "id": "livro-lote-60",
     "nome": "Meditações",
     "autor": "Marco Aurélio (Edipro)",
     "categorias": [
@@ -1486,7 +1511,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-59",
+    "id": "livro-lote-61",
     "nome": "A Consolação da Filosofia",
     "autor": "Boécio",
     "categorias": [
@@ -1507,7 +1532,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-60",
+    "id": "livro-lote-62",
     "nome": "Alcibíades I",
     "autor": "Platão (Penguin Companhia)",
     "categorias": [
@@ -1528,7 +1553,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-61",
+    "id": "livro-lote-63",
     "nome": "Iluminismo Radical: A Filosofia e a Construção da Modernidade (1650–1750)",
     "autor": "Jonathan I. Israel",
     "categorias": [
@@ -1549,7 +1574,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-62",
+    "id": "livro-lote-64",
     "nome": "Superinteligência: Caminhos, Perigos e Estratégias para um Novo Mundo",
     "autor": "Nick Bostrom",
     "categorias": [
@@ -1571,7 +1596,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-63",
+    "id": "livro-lote-65",
     "nome": "Onde Nascem os Gênios",
     "autor": "Eric Weiner",
     "categorias": [
@@ -1593,7 +1618,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-64",
+    "id": "livro-lote-66",
     "nome": "Marco Aurélio: O Imperador Filósofo",
     "autor": "Pierre Grimal",
     "categorias": [
@@ -1614,7 +1639,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-65",
+    "id": "livro-lote-67",
     "nome": "Língua Portuguesa para Concursos da FGV",
     "autor": "Duda Nogueira",
     "categorias": [
@@ -1635,7 +1660,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-66",
+    "id": "livro-lote-68",
     "nome": "Dicionário de Dificuldades da Língua Portuguesa (3ª ed.)",
     "autor": "Domingos Paschoal Cegalla",
     "categorias": [
@@ -1656,7 +1681,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-67",
+    "id": "livro-lote-69",
     "nome": "Cartas & Máximas Principais",
     "autor": "Epicuro (Penguin Companhia)",
     "categorias": [
@@ -1677,7 +1702,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-68",
+    "id": "livro-lote-70",
     "nome": "Introdução à Filosofia Política",
     "autor": "Colin Bird",
     "categorias": [
@@ -1698,7 +1723,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-69",
+    "id": "livro-lote-71",
     "nome": "O Fuzzy e o Techie: Por Que as Ciências Humanas Vão Dominar o Mundo Digital",
     "autor": "Scott Hartley",
     "categorias": [
@@ -1720,7 +1745,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-70",
+    "id": "livro-lote-72",
     "nome": "Entendendo Algoritmos: Um Guia Ilustrado para Programadores e Outros Curiosos",
     "autor": "Aditya Y. Bhargava",
     "categorias": [
@@ -1741,7 +1766,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-71",
+    "id": "livro-lote-73",
     "nome": "Encountering Life in the Universe: Ethical Foundations and Social Implications of Astrobiology",
     "autor": "Chris Impey, Anna H. Spitz e William Stoeger (Eds.)",
     "categorias": [
@@ -1763,7 +1788,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-72",
+    "id": "livro-lote-74",
     "nome": "Coleção Friedrich Nietzsche (Companhia das Letras + Box Biblioteca Nietzsche + Dicionário)",
     "autor": "Friedrich Nietzsche",
     "categorias": [
@@ -1785,7 +1810,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-73",
+    "id": "livro-lote-75",
     "nome": "Onze Lições Sobre a Virtude (Comentário ao Segundo Livro da Ética de Aristóteles)",
     "autor": "Santo Tomás de Aquino",
     "categorias": [
@@ -1806,7 +1831,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-74",
+    "id": "livro-lote-76",
     "nome": "Sobre a Vida Feliz",
     "autor": "Santo Agostinho",
     "categorias": [
@@ -1827,7 +1852,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-75",
+    "id": "livro-lote-77",
     "nome": "Carta Sobre a Felicidade (A Meneceu)",
     "autor": "Epicuro (Editora Unesp)",
     "categorias": [
@@ -1848,7 +1873,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-76",
+    "id": "livro-lote-78",
     "nome": "Anathem",
     "autor": "Neal Stephenson",
     "categorias": [
@@ -1869,7 +1894,7 @@
     "vendido": false
   },
   {
-    "id": "livro-lote-77",
+    "id": "livro-lote-79",
     "nome": "O Senhor dos Anéis (Box com 3 volumes)",
     "autor": "J. R. R. Tolkien",
     "categorias": [
