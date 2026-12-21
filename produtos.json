@@ -284,15 +284,15 @@
       "filosofia"
     ],
     "categoria": "filosofia",
-    "valor": null,
-    "estado": "Seminovo",
+    "valor": 30,
+    "estado": "",
     "descricao": "Coletânea de reflexões filosóficas em que Schopenhauer aborda a finitude humana, o medo da morte, a essência da existência e a consciência diante do inevitável.",
     "imagens": {
       "frente": "images/fotos-livros/62E9BABD-46E4-48EF-A80D-7FE403D3ABB8 2026-11-15 às 16.02.29.jpeg",
-      "verso": "images/fotos-livros/9C54E9F8-83C2-4D8A-A1B1-0EAAAEF50B7A 2026-11-15 às 16.02.51.jpeg",
-      "lombada1": "images/fotos-livros/9A68AAF0-70EE-4A4B-A408-B7E20B7A041F 2026-11-15 às 16.02.36.jpeg",
+      "verso": "images/fotos-livros/9A68AAF0-70EE-4A4B-A408-B7E20B7A041F 2026-11-15 às 16.02.36.jpeg",
+      "lombada1": "",
       "lombada2": "",
-      "folhas": "",
+      "folhas": "images/fotos-livros/9C54E9F8-83C2-4D8A-A1B1-0EAAAEF50B7A 2026-11-15 às 16.02.51.jpeg",
       "detalhes": []
     },
     "vendido": false
