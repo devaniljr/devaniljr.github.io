@@ -1,0 +1,15 @@
+# Dependências
+node_modules/
+package-lock.json
+
+# Diretórios temporários de deploy
+.dist_deploy/
+_site/
+
+# Sistema Operacional e Logs
+.DS_Store
+*.log
+npm-debug.log*
+
+# server.js é só local, não vai pro GitHub Pages
+server.js

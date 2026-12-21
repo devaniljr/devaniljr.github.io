@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lojinha do Dev ☕ Livros com História & Frete Grátis</title>
+  <meta name="description" content="Lojinha aconchegante de livros de programação, filosofia, ciência, idiomas e concursos. Exemplares bem cuidados com fotos reais e frete grátis para todo o Brasil.">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☕</text></svg>">
+  
+  <!-- Fontes Google: Lora (serif literária) + Plus Jakarta Sans (leitura confortável) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Folha de Estilos Principal -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Barra de Topo Aconchegante -->
+  <aside class="top-announcement">
+    <div class="container top-announcement__content">
+      <span class="top-announcement__message">
+        🌿 <strong>Frete Grátis</strong> para todo o Brasil via Registro Módico Correios ☕
+      </span>
+      <div class="top-announcement__right">
+        <button id="cityChip" class="city-chip" aria-label="Trocar cidade" style="display:none;">
+          <span>📍</span>
+          <span id="cityChipLabel"></span>
+          <span class="city-chip__change">trocar</span>
+        </button>
+        <a href="https://wa.me/5569993306972" target="_blank" rel="noopener noreferrer" class="top-announcement__link">
+          <svg class="whatsapp-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.49-.4-.42-.56-.43h-.47c-.17 0-.44.06-.67.31-.23.25-.89.87-.89 2.12 0 1.25.91 2.46 1.04 2.63.13.17 1.8 2.75 4.36 3.86.61.26 1.09.42 1.46.54.61.2 1.17.17 1.61.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.16-.48-.28Z"/>
+          </svg>
+          <span>WhatsApp: (69) 99330-6972</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Cabeçalho Aconchegante -->
+  <header class="header">
+    <div class="container header__container">
+      <a href="./" class="brand">
+        <div class="brand__icon">☕</div>
+        <div class="brand__text">
+          <span class="brand__title">Lojinha do Dev</span>
+          <span class="brand__tagline">Livros com história para sua estante 📚</span>
+        </div>
+      </a>
+
+      <!-- Barra de Pesquisa Rápida -->
+      <div class="header__search">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="searchInput" placeholder="Buscar por título, autor ou assunto..." aria-label="Pesquisar livros">
+        <button id="clearSearchBtn" class="search-clear-btn" aria-label="Limpar pesquisa" title="Limpar">✕</button>
+      </div>
+
+      <!-- Botão da Sacola -->
+      <div class="header__actions">
+        <button id="cartToggleBtn" class="cart-button" aria-label="Abrir sacola de compras">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-button__label">Sacola</span>
+          <span id="cartCountBadge" class="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Seletor de Categorias Aconchegante com Emojis -->
+  <nav class="categories-bar" aria-label="Categorias de livros">
+    <div class="container categories-bar__container">
+      <div class="categories-scroll" id="categoriesNav">
+        <button class="category-pill is-active" data-category="todos">
+          <span class="pill-emoji">📚</span> Todos os Livros
+        </button>
+        <button class="category-pill" data-category="especiais">
+          <span class="pill-emoji">⭐</span> Especiais
+        </button>
+        <button class="category-pill" data-category="programação">
+          <span class="pill-emoji">💻</span> Programação
+        </button>
+        <button class="category-pill" data-category="filosofia">
+          <span class="pill-emoji">🏛️</span> Filosofia
+        </button>
+        <button class="category-pill" data-category="ciência">
+          <span class="pill-emoji">🔬</span> Ciência
+        </button>
+        <button class="category-pill" data-category="ficção">
+          <span class="pill-emoji">📖</span> Ficção
+        </button>
+        <button class="category-pill" data-category="concursos">
+          <span class="pill-emoji">⚖️</span> Concursos
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Conteúdo Principal do Catálogo -->
+  <main class="main-content container">
+    <div class="catalog-toolbar">
+      <div class="catalog-info">
+        <h1 id="currentCategoryHeading" class="catalog-title">Todos os Livros</h1>
+        <span id="catalogCount" class="catalog-count">Carregando estante...</span>
+      </div>
+
+      <div class="catalog-sort">
+        <label for="sortSelect">Ordenar por:</label>
+        <select id="sortSelect" class="form-select">
+          <option value="default">Padrão da estante</option>
+          <option value="price-asc">Menor Preço</option>
+          <option value="price-desc">Maior Preço</option>
+          <option value="name-asc">Título (A-Z)</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Grid de Livros 100% Uniforme -->
+    <div id="productGrid" class="product-grid" aria-live="polite">
+      <div class="loading-state">
+        <div class="spinner"></div>
+        <p>Buscando os livros com carinho na estante... ☕📖</p>
+      </div>
+    </div>
+
+    <!-- Estado Vazio -->
+    <div id="emptyCatalogState" class="empty-state" style="display: none;">
+      <div class="empty-icon">☕📖</div>
+      <h3>Nenhum livro por aqui no momento</h3>
+      <p id="emptyStateMessage">Não encontramos nenhum exemplar com esse filtro.</p>
+      <button id="resetSearchBtn" class="btn btn-secondary">Ver Todos os Livros</button>
+    </div>
+  </main>
+
+  <!-- Modal de Detalhes e Fotos do Livro -->
+  <div id="bookModal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-labelledby="modalBookTitle">
+    <div class="modal-card">
+      <button id="modalCloseBtn" class="modal-close-btn" aria-label="Fechar detalhes">✕</button>
+
+      <div class="modal-layout">
+        <!-- Galeria de Fotos e Ângulos -->
+        <div class="modal-gallery">
+          <div class="gallery-main-container">
+            <img id="galleryMainImg" src="" alt="Foto do Livro" class="gallery-main-img">
+            <span id="galleryCurrentBadge" class="gallery-current-badge">Frente</span>
+          </div>
+
+          <!-- Legenda em Destaque para Fotos de Detalhes -->
+          <div id="galleryCaptionBox" class="gallery-caption-box" style="display: none;">
+            <div class="caption-header">
+              <span class="caption-icon">🔍</span>
+              <strong>Observação deste detalhe:</strong>
+            </div>
+            <p id="galleryCaptionText" class="caption-text"></p>
+          </div>
+
+          <!-- Miniaturas de Ângulos -->
+          <div class="gallery-angles-label">Escolha um ângulo para inspecionar:</div>
+          <div id="galleryThumbs" class="gallery-thumbs-bar"></div>
+        </div>
+
+        <!-- Informações e Ações do Livro -->
+        <div class="modal-details">
+          <div class="modal-details__header">
+            <div class="modal-badges-row">
+              <span id="modalBookCondition" class="book-condition-badge">Seminovo</span>
+              <span class="shipping-badge">🚚 Frete Grátis</span>
+            </div>
+            <h2 id="modalBookTitle" class="modal-book-title">Título do Livro</h2>
+            <p id="modalBookAuthor" class="modal-book-author">Autor do Livro</p>
+          </div>
+
+          <div class="modal-price-box">
+            <div class="price-wrap">
+              <span class="price-prefix">Valor do exemplar:</span>
+              <span id="modalBookPrice" class="modal-book-price">R$ 0,00</span>
+            </div>
+          </div>
+
+          <div class="modal-description-box">
+            <h3>Sobre esta edição:</h3>
+            <p id="modalBookDescription">Descrição detalhada do exemplar...</p>
+          </div>
+
+          <!-- Ações de Compra -->
+          <div class="modal-actions">
+            <button id="modalBuyNowBtn" class="btn btn-whatsapp btn-block btn-lg">
+              <svg class="whatsapp-icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.49-.4-.42-.56-.43h-.47c-.17 0-.44.06-.67.31-.23.25-.89.87-.89 2.12 0 1.25.91 2.46 1.04 2.63.13.17 1.8 2.75 4.36 3.86.61.26 1.09.42 1.46.54.61.2 1.17.17 1.61.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.16-.48-.28Z"/>
+              </svg>
+              <span>Comprar pelo WhatsApp</span>
+            </button>
+            <button id="modalAddToCartBtn" class="btn btn-secondary btn-block">
+              🛍️ Adicionar à Minha Sacola
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gaveta Lateral da Sacola (Offcanvas Drawer) -->
+  <div id="cartDrawerBackdrop" class="cart-drawer-backdrop" aria-hidden="true">
+    <aside class="cart-drawer" role="dialog" aria-labelledby="cartDrawerTitle">
+      <div class="cart-drawer__header">
+        <div class="cart-drawer__title-wrap">
+          <span class="cart-header-icon">☕📚</span>
+          <h2 id="cartDrawerTitle">Minha Sacola</h2>
+        </div>
+        <button id="cartCloseBtn" class="cart-drawer__close" aria-label="Fechar sacola">✕</button>
+      </div>
+
+      <!-- Conteúdo com Itens -->
+      <div id="cartItemsList" class="cart-drawer__body"></div>
+
+      <!-- Estado Vazio da Sacola -->
+      <div id="cartEmptyState" class="cart-empty-state" style="display: none;">
+        <div class="cart-empty-icon">☕📖</div>
+        <h3>Sua sacola está vazia</h3>
+        <p>Que tal escolher uma nova leitura para acompanhar seu café?</p>
+        <button id="cartStartShoppingBtn" class="btn btn-secondary">Explorar Livros</button>
+      </div>
+
+      <!-- Rodapé da Sacola com Total e Finalização (Sem campos de nome/endereço) -->
+      <div id="cartFooter" class="cart-drawer__footer">
+        <div class="cart-summary">
+          <div class="cart-summary-row">
+            <span>Subtotal (<span id="cartTotalItemsCount">0</span> livros):</span>
+            <strong id="cartSubtotalValue">R$ 0,00</strong>
+          </div>
+          <div class="cart-summary-row cart-summary-row--shipping">
+            <span>Frete Correios:</span>
+            <strong class="free-badge">GRÁTIS</strong>
+          </div>
+          <div class="cart-summary-row cart-summary-row--total">
+            <span>Total:</span>
+            <strong id="cartTotalValue">R$ 0,00</strong>
+          </div>
+        </div>
+
+        <button id="cartCheckoutBtn" class="btn btn-whatsapp btn-block btn-lg btn-checkout">
+          <svg class="whatsapp-icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.49-.4-.42-.56-.43h-.47c-.17 0-.44.06-.67.31-.23.25-.89.87-.89 2.12 0 1.25.91 2.46 1.04 2.63.13.17 1.8 2.75 4.36 3.86.61.26 1.09.42 1.46.54.61.2 1.17.17 1.61.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.16-.48-.28Z"/>
+          </svg>
+          <span>Finalizar Pedido no WhatsApp</span>
+        </button>
+
+        <button id="cartClearBtn" class="cart-clear-link">Esvaziar sacola</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Toast de Notificações -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- Rodapé Aconchegante -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <div class="footer-brand-title">☕ Lojinha do Dev</div>
+        <p class="footer-brand-desc">
+          Oi! Eu sou o <a href="https://www.instagram.com/devani.junior/" target="_blank" rel="noopener noreferrer" class="footer-instagram-link" title="Instagram: @devani.junior"><svg class="instagram-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg><span>Devanil</span></a>. Por um bom tempo criei vídeos na internet compartilhando curiosidades e conhecimento (quem sabe um dia eu volto 😅). Hoje estou mergulhando em uma nova fase de estudos e resolvi abrir espaço na estante, passando para frente alguns livros que me inspiraram muito nessa caminhada. Todos estão super bem cuidados e estou pedindo cerca de metade do preço de loja. Espero que eles façam boa companhia aí na sua estante também 😉
+        </p>
+      </div>
+      <div class="footer-contact">
+        <h4>Contato Direto</h4>
+        <p>
+          <a href="https://wa.me/5569993306972" target="_blank" rel="noopener noreferrer" class="footer-whatsapp-link">
+            <svg class="whatsapp-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.34-.76-1.84-.2-.49-.4-.42-.56-.43h-.47c-.17 0-.44.06-.67.31-.23.25-.89.87-.89 2.12 0 1.25.91 2.46 1.04 2.63.13.17 1.8 2.75 4.36 3.86.61.26 1.09.42 1.46.54.61.2 1.17.17 1.61.1.49-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.16-.48-.28Z"/>
+            </svg>
+            <span>WhatsApp: (69) 99330-6972</span>
+          </a>
+        </p>
+        <p class="footer-note">Hospedado com carinho no GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Seleção de Cidade -->
+  <div id="cityModal" class="city-modal-backdrop" aria-hidden="true" role="dialog" aria-labelledby="cityModalTitle">
+    <div class="city-modal-card">
+      <div class="city-modal__icon">📦</div>
+      <h2 id="cityModalTitle" class="city-modal__title">De que cidade você é?</h2>
+      <p class="city-modal__subtitle">
+        Isso nos ajuda a mostrar o preço certo para você — com frete já incluso ☕
+      </p>
+
+      <div class="city-modal__options">
+        <button id="cityBtnPortoVelho" class="city-option-btn city-option-btn--porto-velho">
+          <span class="city-option-btn__icon">
+            <img src="images/pvh-icon.png" alt="Porto Velho" class="pvh-icon">
+          </span>
+          <span class="city-option-btn__label">Porto Velho</span>
+          <span class="city-option-btn__desc">Entrega local · frete reduzido</span>
+        </button>
+
+        <button id="cityBtnNacional" class="city-option-btn city-option-btn--nacional">
+          <span class="city-option-btn__icon">🇧🇷</span>
+          <span class="city-option-btn__label">Outra cidade do Brasil</span>
+          <span class="city-option-btn__desc">Envio pelos Correios para todo o país</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script Principal da Loja -->
+  <script src="js/app.js"></script>
+</body>
+</html>
