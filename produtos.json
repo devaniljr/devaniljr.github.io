@@ -348,8 +348,8 @@
       "filosofia"
     ],
     "categoria": "filosofia",
-    "valor": null,
-    "estado": "Seminovo",
+    "valor": 40,
+    "estado": "",
     "descricao": "Coletânea de reflexões diárias baseadas nos ensinamentos de Sêneca, Epicteto e Marco Aurélio, oferecendo lições práticas de autocontrole, clareza mental e resiliência para o dia a dia.",
     "imagens": {
       "frente": "images/fotos-livros/A5202220-B5D9-46BF-821D-ABF9A4FC4F1D 2026-11-15 às 16.07.07.jpeg",
