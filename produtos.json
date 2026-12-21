@@ -369,15 +369,15 @@
       "filosofia"
     ],
     "categoria": "filosofia",
-    "valor": null,
-    "estado": "Seminovo",
+    "valor": 40,
+    "estado": "",
     "descricao": "Guia prático e acessível sobre como aplicar os princípios do estoicismo na vida cotidiana para lidar melhor com adversidades, emoções e decisões.",
     "imagens": {
       "frente": "images/fotos-livros/3AFA3597-6BB1-4CD4-A865-82111F64A666 2026-11-15 às 16.08.36.jpeg",
-      "verso": "images/fotos-livros/A9AD90A4-4D54-4A13-BF79-4C9A66287F03 2026-11-15 às 16.09.01.jpeg",
+      "verso": "",
       "lombada1": "images/fotos-livros/1D0BA072-AA7E-4B2B-B919-FE9003727A84 2026-11-15 às 16.08.44.jpeg",
       "lombada2": "",
-      "folhas": "",
+      "folhas": "images/fotos-livros/A9AD90A4-4D54-4A13-BF79-4C9A66287F03 2026-11-15 às 16.09.01.jpeg",
       "detalhes": []
     },
     "vendido": false
