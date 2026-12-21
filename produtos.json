@@ -387,11 +387,12 @@
     "nome": "Harry Potter (Pedra Filosofal, Câmara Secreta e Prisioneiro de Azkaban)",
     "autor": "J. K. Rowling",
     "categorias": [
+      "especiais",
       "ficção"
     ],
-    "categoria": "ficção",
-    "valor": null,
-    "estado": "Seminovo",
+    "categoria": "especiais",
+    "valor": 75,
+    "estado": "",
     "descricao": "Os três primeiros volumes da saga que acompanha o jovem bruxo Harry Potter em sua descoberta do mundo mágico, sua chegada a Hogwarts e os primeiros mistérios envolvendo Lord Voldemort.",
     "imagens": {
       "frente": "images/fotos-livros/AF997D7E-DE3F-4BD0-BA7F-7CA0F44B1C5C 2026-11-15 às 16.09.41.jpeg",
