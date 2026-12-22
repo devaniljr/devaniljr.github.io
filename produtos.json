@@ -516,11 +516,11 @@
     "nome": "Iniciação à Lógica Matemática",
     "autor": "Edgard de Alencar Filho",
     "categorias": [
-      "ciência",
-      "programação"
+      "programação",
+      "ciência"
     ],
-    "categoria": "ciência",
-    "valor": null,
+    "categoria": "programação",
+    "valor": 40,
     "estado": "Bom estado",
     "descricao": "Introdução clássica e didática à lógica matemática, cobrindo cálculo proposicional, tabelas-verdade, equivalências lógicas, regras de inferência e lógica de predicados.",
     "imagens": {
