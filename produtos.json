@@ -1136,7 +1136,7 @@
       "ciência"
     ],
     "categoria": "ciência",
-    "valor": 35,
+    "valor": null,
     "estado": "Bom estado",
     "descricao": "Introdução envolvente à teoria da probabilidade e à estatística, mostrando como a matemática do acaso ajuda a tomar decisões melhores e a evitar armadilhas intuitivas.",
     "imagens": {
@@ -1157,34 +1157,13 @@
       "ciência"
     ],
     "categoria": "ciência",
-    "valor": 35,
+    "valor": null,
     "estado": "Bom estado",
     "descricao": "Biografia acessível que retrata tanto as descobertas revolucionárias de Albert Einstein quanto suas relações humanas, dúvidas e contradições.",
     "imagens": {
       "frente": "images/fotos-livros/B2898558-9AAC-4564-8D65-9810BEB6866F 2026-12-19 às 13.46.25.jpeg",
       "verso": "",
       "lombada1": "images/fotos-livros/362D97F1-A7F2-4658-8B07-EA37DE7EF6B1 2026-12-19 às 13.46.30.jpeg",
-      "lombada2": "",
-      "folhas": "",
-      "detalhes": []
-    },
-    "vendido": false
-  },
-  {
-    "id": "livro-lote-44",
-    "nome": "A Guerra dos Mundos",
-    "autor": "H. G. Wells",
-    "categorias": [
-      "ficção"
-    ],
-    "categoria": "ficção",
-    "valor": 35,
-    "estado": "Bom estado",
-    "descricao": "Clássico fundador da ficção científica que narra a invasão da Terra por marcianos tecnologicamente avançados e a luta pela sobrevivência humana.",
-    "imagens": {
-      "frente": "images/fotos-livros/1A08D21B-EA9F-4501-8D88-7BFEE8D59EC0 2026-12-19 às 13.46.55.jpeg",
-      "verso": "",
-      "lombada1": "images/fotos-livros/C931CF1B-20AE-4CCC-AFEC-DB48B780A92A 2026-12-19 às 13.47.02.jpeg",
       "lombada2": "",
       "folhas": "",
       "detalhes": []
