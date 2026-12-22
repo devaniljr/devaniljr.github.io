@@ -770,12 +770,12 @@
     "nome": "A Divina Comédia de Dante (Box)",
     "autor": "Dante Alighieri",
     "categorias": [
-      "ficção",
-      "especiais"
+      "especiais",
+      "ficção"
     ],
-    "categoria": "ficção",
-    "valor": null,
-    "estado": "Bom estado",
+    "categoria": "especiais",
+    "valor": 40,
+    "estado": "Como Novo",
     "descricao": "Edição em box do clássico poema épico que narra a jornada de Dante pelo Inferno, Purgatório e Paraíso em busca de redenção e conhecimento.",
     "imagens": {
       "frente": "images/fotos-livros/609F66BD-ACD6-4A92-BCE0-86EF020B024B 2026-12-19 às 13.25.32.jpeg",
