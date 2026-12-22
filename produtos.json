@@ -710,8 +710,8 @@
       "programação"
     ],
     "categoria": "programação",
-    "valor": null,
-    "estado": "Bom estado",
+    "valor": 100,
+    "estado": "Como Novo",
     "descricao": "Livro didático e visualmente envolvente que ensina os principais padrões de projeto orientados a objetos (Factory, Observer, Decorator, Strategy e outros) com exemplos práticos em Java.",
     "imagens": {
       "frente": "images/fotos-livros/208B4137-B376-41B7-9E53-819B7EF52B1D 2026-12-19 às 12.05.33.jpeg",
