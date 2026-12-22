@@ -901,8 +901,8 @@
       "ciência"
     ],
     "categoria": "ciência",
-    "valor": null,
-    "estado": "Bom estado",
+    "valor": 20,
+    "estado": "Como Novo",
     "descricao": "Livro direto e bem-humorado que mostra como o pensamento científico está presente em decisões diárias sobre saúde, alimentação, tecnologia e meio ambiente.",
     "imagens": {
       "frente": "images/fotos-livros/835F12A2-4D9A-417D-8E3B-DBBBFAD28CA4 2026-12-19 às 13.28.12.jpeg",
