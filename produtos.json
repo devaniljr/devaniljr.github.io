@@ -625,8 +625,8 @@
       "programação"
     ],
     "categoria": "programação",
-    "valor": null,
-    "estado": "Bom estado",
+    "valor": 50,
+    "estado": "Como Novo",
     "descricao": "Referência fundamental para programadores que desejam escrever código legível, testável e sustentável, com princípios, heurísticas e estudos de caso reais.",
     "imagens": {
       "frente": "images/fotos-livros/4442DC54-CB2F-4367-AF19-CE0B1A671E3D 2026-12-19 às 12.02.54.jpeg",
