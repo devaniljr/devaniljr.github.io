@@ -646,8 +646,8 @@
       "programação"
     ],
     "categoria": "programação",
-    "valor": null,
-    "estado": "Bom estado",
+    "valor": 50,
+    "estado": "Como Novo",
     "descricao": "Apresenta princípios universais de arquitetura de software — como SOLID, separação de responsabilidades e independência de frameworks — para construir sistemas duradouros.",
     "imagens": {
       "frente": "images/fotos-livros/ABB26861-4209-4434-9400-FDD893B73829 2026-12-19 às 12.03.14.jpeg",
