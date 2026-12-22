@@ -1771,11 +1771,11 @@
     "nome": "Coleção Friedrich Nietzsche (Companhia das Letras + Box Biblioteca Nietzsche + Dicionário)",
     "autor": "Friedrich Nietzsche",
     "categorias": [
-      "filosofia",
-      "especiais"
+      "especiais",
+      "filosofia"
     ],
-    "categoria": "filosofia",
-    "valor": null,
+    "categoria": "especiais",
+    "valor": 150,
     "estado": "Bom estado",
     "descricao": "Conjunto de obras de Nietzsche incluindo Aurora, A Gaia Ciência, Humano, Demasiado Humano, O Caso Wagner, Genealogia da Moral, O Nascimento da Tragédia, Ecce Homo, Dicionário Nietzsche e o box Biblioteca Nietzsche.",
     "imagens": {
