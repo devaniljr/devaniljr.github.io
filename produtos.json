@@ -472,12 +472,12 @@
     "nome": "Trilogia da Fundação",
     "autor": "Isaac Asimov",
     "categorias": [
-      "ficção",
-      "especiais"
+      "especiais",
+      "ficção"
     ],
-    "categoria": "ficção",
-    "valor": null,
-    "estado": "Bom estado",
+    "categoria": "especiais",
+    "valor": 100,
+    "estado": "Como Novo",
     "descricao": "Clássico absoluto da ficção científica que narra a tentativa do matemático Hari Seldon de preservar o conhecimento humano e reduzir a era de trevas após a queda inevitável do Império Galáctico.",
     "imagens": {
       "frente": "images/fotos-livros/1DBE7CA5-D808-4FDA-A6BD-A107A43C9067 2026-12-19 às 11.58.45.jpeg",
