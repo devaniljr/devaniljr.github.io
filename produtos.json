@@ -1877,12 +1877,12 @@
     "nome": "O Senhor dos Anéis (Box com 3 volumes)",
     "autor": "J. R. R. Tolkien",
     "categorias": [
-      "ficção",
-      "especiais"
+      "especiais",
+      "ficção"
     ],
-    "categoria": "ficção",
-    "valor": null,
-    "estado": "Bom estado",
+    "categoria": "especiais",
+    "valor": 80,
+    "estado": "Como Novo",
     "descricao": "Edição em box da obra-prima da fantasia épica que narra a jornada de Frodo Bolseiro e da Sociedade do Anel para destruir o Um Anel e derrotar Sauron na Terra-média.",
     "imagens": {
       "frente": "images/fotos-livros/32847DE3-8C2D-46B2-B885-789E9D3D9DEE 2026-12-19 às 14.39.53.jpeg",
