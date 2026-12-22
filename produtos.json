@@ -433,8 +433,8 @@
       "filosofia"
     ],
     "categoria": "filosofia",
-    "valor": null,
-    "estado": "Bom estado",
+    "valor": 20,
+    "estado": "Com marcas",
     "descricao": "Ensaio conciso e provocador em que Bertrand Russell expõe sua visão racionalista e humanista sobre ética, religião, liberdade, ciência e o sentido de uma boa vida.",
     "imagens": {
       "frente": "images/fotos-livros/2C6CFF73-024B-4B4F-A189-DD170E825600 2026-12-19 às 11.57.39.jpeg",
