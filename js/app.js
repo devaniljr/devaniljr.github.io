@@ -251,7 +251,7 @@ function renderCatalog() {
 
   DOM.productGrid.innerHTML = state.filteredProducts.map(book => {
     const coverUrl = (book.imagens && book.imagens.frente) ? book.imagens.frente : 'images/placeholder-book.svg';
-    const condition = book.estado || 'Seminovo';
+    const condition = book.estado || 'Bom estado';
     const author = book.autor || 'Autor não informado';
 
     return `
@@ -305,7 +305,7 @@ window.openBookModal = function(bookId) {
   DOM.modalBookTitle.textContent = book.nome;
   DOM.modalBookAuthor.textContent = book.autor ? `Por ${book.autor}` : '';
   DOM.modalBookPrice.textContent = formatBookPrice(book);
-  DOM.modalBookCondition.textContent = book.estado || 'Exemplar físico';
+  DOM.modalBookCondition.textContent = book.estado || 'Bom estado';
   DOM.modalBookDescription.textContent = book.descricao || 'Exemplar bem cuidado, pronto para leitura e pronta entrega.';
 
   // Fotos e ângulos

@@ -261,7 +261,7 @@ function renderTable() {
     const isSold = book.vendido === true || book.vendido === 'true';
     const coverUrl = (book.imagens && book.imagens.frente) ? resolveImgUrl(book.imagens.frente) : '../images/placeholder-book.svg';
     const author = book.autor || 'Autor não informado';
-    const condition = book.estado || 'Seminovo';
+    const condition = book.estado || 'Bom estado';
     const cats = getBookCategories(book);
 
     const categoriesHtml = cats.length > 0 
@@ -426,7 +426,7 @@ window.openEditModal = function(bookId) {
   DOM.bookNome.value = book.nome || '';
   DOM.bookAutor.value = book.autor || '';
   DOM.bookValor.value = book.valor || '';
-  DOM.bookEstado.value = book.estado || 'Seminovo - Excelente';
+  DOM.bookEstado.value = book.estado || 'Bom estado';
   DOM.bookDescricao.value = book.descricao || '';
   DOM.bookVendido.checked = (book.vendido === true || book.vendido === 'true');
 

@@ -30,7 +30,7 @@ Projetada especialmente para deploy no **GitHub Pages**, com um **painel adminis
 - Acessível apenas em ambiente local (`http://localhost:3000/admin`).
 - **Dashboard de Estoque:** Mostra total de livros, quantos estão disponíveis, quantos estão vendidos e o valor total em estoque ativo.
 - **Cadastro e Edição Visual:**
-  - Nome, autor, valor (R$), condição física e sinopse.
+  - Nome, autor, valor (R$), condição física (Impecável, Bom estado, Com marcas ou Precisa de restauração) e sinopse.
   - Upload direto de imagens (salva automaticamente em `images/produtos/`) ou preenchimento de URL.
   - Adição dinâmica de fotos de detalhes com legendas explicativas personalizadas.
 - **Alternar Status com 1 Clique:**
