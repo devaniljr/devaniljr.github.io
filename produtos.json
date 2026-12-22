@@ -494,12 +494,12 @@
     "nome": "A Origem das Espécies (Edipro)",
     "autor": "Charles Darwin",
     "categorias": [
-      "ciência",
-      "especiais"
+      "especiais",
+      "ciência"
     ],
-    "categoria": "ciência",
-    "valor": null,
-    "estado": "Bom estado",
+    "categoria": "especiais",
+    "valor": 70,
+    "estado": "Como Novo",
     "descricao": "Obra revolucionária que fundamentou a biologia moderna ao apresentar a teoria da evolução por seleção natural, explicando como as espécies se adaptam e se diversificam ao longo do tempo.",
     "imagens": {
       "frente": "images/fotos-livros/F7E00CF6-E96F-42A7-B7AF-259A98CBBD79 2026-12-19 às 11.59.44.jpeg",
