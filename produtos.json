@@ -1111,11 +1111,11 @@
     "nome": "História da Filosofia Ocidental (Box com 3 volumes)",
     "autor": "Bertrand Russell",
     "categorias": [
-      "filosofia",
-      "especiais"
+      "especiais",
+      "filosofia"
     ],
-    "categoria": "filosofia",
-    "valor": null,
+    "categoria": "especiais",
+    "valor": 70,
     "estado": "Bom estado",
     "descricao": "Panorama monumental da filosofia ocidental — dividida em Filosofia Antiga, Católica e Moderna — escrita por Bertrand Russell com clareza, ironia e contextualização histórica.",
     "imagens": {
